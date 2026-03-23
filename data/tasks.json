@@ -1,0 +1,83 @@
+[
+  {
+    "id": "task_acad_notes",
+    "title": "Revise a chapter and write 15-point notes",
+    "category": "academic",
+    "difficulty": 3,
+    "estimatedTime": 35,
+    "tags": ["academic", "study"],
+    "prerequisites": []
+  },
+  {
+    "id": "task_acad_pyq",
+    "title": "Solve previous-year questions (timed 25 min)",
+    "category": "academic",
+    "difficulty": 4,
+    "estimatedTime": 25,
+    "tags": ["academic", "exam"],
+    "prerequisites": []
+  },
+  {
+    "id": "task_skill_coding_js",
+    "title": "Coding: practice arrays/loops (10 problems)",
+    "category": "skill",
+    "difficulty": 3,
+    "estimatedTime": 35,
+    "tags": ["coding", "skill"],
+    "prerequisites": []
+  },
+  {
+    "id": "task_skill_design_ui",
+    "title": "Design: create one clean UI screen (Figma or paper)",
+    "category": "skill",
+    "difficulty": 2,
+    "estimatedTime": 30,
+    "tags": ["design", "skill"],
+    "prerequisites": []
+  },
+  {
+    "id": "task_skill_business_case",
+    "title": "Business: analyze one brand (offer, audience, channels)",
+    "category": "skill",
+    "difficulty": 3,
+    "estimatedTime": 30,
+    "tags": ["business", "skill"],
+    "prerequisites": []
+  },
+  {
+    "id": "task_career_role",
+    "title": "Career: explore one role (skills, roadmap, salary range)",
+    "category": "career",
+    "difficulty": 2,
+    "estimatedTime": 25,
+    "tags": ["career", "explore"],
+    "prerequisites": []
+  },
+  {
+    "id": "task_career_resume",
+    "title": "Career: update a 1-page student resume",
+    "category": "career",
+    "difficulty": 2,
+    "estimatedTime": 25,
+    "tags": ["career", "writing"],
+    "prerequisites": []
+  },
+  {
+    "id": "task_habits_plan",
+    "title": "Habits: plan tomorrow (top 3 tasks + 1 distraction to avoid)",
+    "category": "habits",
+    "difficulty": 1,
+    "estimatedTime": 10,
+    "tags": ["habits", "productivity"],
+    "prerequisites": []
+  },
+  {
+    "id": "task_habits_deepwork",
+    "title": "Habits: 20-minute deep work sprint (phone away)",
+    "category": "habits",
+    "difficulty": 2,
+    "estimatedTime": 20,
+    "tags": ["habits", "productivity"],
+    "prerequisites": []
+  }
+]

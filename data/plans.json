@@ -1,0 +1,182 @@
+[
+  {
+    "id": "plan_118c301f962c6_19d1bc9014c",
+    "userId": "user_demo",
+    "dateRange": {
+      "start": "2026-03-23",
+      "end": "2026-03-23"
+    },
+    "tasks": [
+      "task_skill_design_ui",
+      "task_skill_coding_js",
+      "task_habits_deepwork"
+    ],
+    "completionStatus": {
+      "task_skill_design_ui": false,
+      "task_skill_coding_js": false,
+      "task_habits_deepwork": false
+    }
+  },
+  {
+    "id": "plan_a86bd2cd5633_19d1bc993c4",
+    "userId": "user_demo",
+    "dateRange": {
+      "start": "2026-03-23",
+      "end": "2026-03-23"
+    },
+    "tasks": [
+      "task_skill_design_ui",
+      "task_skill_coding_js",
+      "task_habits_deepwork"
+    ],
+    "completionStatus": {
+      "task_skill_design_ui": true,
+      "task_skill_coding_js": false,
+      "task_habits_deepwork": false
+    }
+  },
+  {
+    "id": "plan_2affc92630ee5_19d1bcb41e2",
+    "userId": "user_demo",
+    "dateRange": {
+      "start": "2026-03-23",
+      "end": "2026-03-23"
+    },
+    "tasks": [
+      "task_skill_coding_js",
+      "task_skill_design_ui",
+      "task_habits_deepwork"
+    ],
+    "completionStatus": {
+      "task_skill_coding_js": false,
+      "task_skill_design_ui": false,
+      "task_habits_deepwork": false
+    }
+  },
+  {
+    "id": "plan_6e5ca7d991fae_19d1bcc65d0",
+    "userId": "user_demo",
+    "dateRange": {
+      "start": "2026-03-23",
+      "end": "2026-03-23"
+    },
+    "tasks": [
+      "task_skill_coding_js",
+      "task_habits_deepwork",
+      "task_habits_plan"
+    ],
+    "completionStatus": {
+      "task_skill_coding_js": false,
+      "task_habits_deepwork": false,
+      "task_habits_plan": false
+    }
+  },
+  {
+    "id": "plan_060294c4ee577_19d1be04304",
+    "userId": "user_1774289174",
+    "dateRange": {
+      "start": "2026-03-23",
+      "end": "2026-03-23"
+    },
+    "tasks": [
+      "task_skill_coding_js",
+      "task_habits_deepwork",
+      "task_habits_plan"
+    ],
+    "completionStatus": {
+      "task_skill_coding_js": true,
+      "task_habits_deepwork": false,
+      "task_habits_plan": false
+    }
+  },
+  {
+    "id": "plan_e35813e894051_19d1be684e7",
+    "userId": "smoke_19d1be68409",
+    "dateRange": {
+      "start": "2026-03-23",
+      "end": "2026-03-23"
+    },
+    "tasks": [
+      "task_skill_design_ui",
+      "task_skill_coding_js",
+      "task_habits_deepwork"
+    ],
+    "completionStatus": {
+      "task_skill_design_ui": true,
+      "task_skill_coding_js": false,
+      "task_habits_deepwork": false
+    }
+  },
+  {
+    "id": "plan_6f1af5425a64_19d1bf234ba",
+    "userId": "user_19d1bf22d69",
+    "dateRange": {
+      "start": "2026-03-23",
+      "end": "2026-03-23"
+    },
+    "tasks": [
+      "task_skill_design_ui",
+      "task_habits_deepwork",
+      "task_habits_plan"
+    ],
+    "completionStatus": {
+      "task_skill_design_ui": true,
+      "task_habits_deepwork": false,
+      "task_habits_plan": false
+    }
+  },
+  {
+    "id": "plan_ac21844cdc3eb_19d1bf3f303",
+    "userId": "user_19d1bf3ead6",
+    "dateRange": {
+      "start": "2026-03-23",
+      "end": "2026-03-23"
+    },
+    "tasks": [
+      "task_skill_design_ui",
+      "task_habits_deepwork",
+      "task_habits_plan"
+    ],
+    "completionStatus": {
+      "task_skill_design_ui": true,
+      "task_habits_deepwork": false,
+      "task_habits_plan": false
+    }
+  },
+  {
+    "id": "plan_27ff74313fffb_19d1bf6122c",
+    "userId": "user_19d1bf6097f",
+    "dateRange": {
+      "start": "2026-03-23",
+      "end": "2026-03-23"
+    },
+    "tasks": [
+      "task_skill_design_ui",
+      "task_habits_deepwork",
+      "task_habits_plan"
+    ],
+    "completionStatus": {
+      "task_skill_design_ui": true,
+      "task_habits_deepwork": false,
+      "task_habits_plan": false
+    }
+  },
+  {
+    "id": "plan_40c982f482ebb_19d1bf7ca20",
+    "userId": "user_19d1bf6f00d",
+    "dateRange": {
+      "start": "2026-03-23",
+      "end": "2026-03-23"
+    },
+    "tasks": [
+      "task_skill_design_ui",
+      "task_skill_coding_js",
+      "task_habits_deepwork"
+    ],
+    "completionStatus": {
+      "task_skill_design_ui": false,
+      "task_skill_coding_js": false,
+      "task_habits_deepwork": false
+    }
+  }
+]

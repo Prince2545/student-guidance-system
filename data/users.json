@@ -1,0 +1,112 @@
+[
+  {
+    "id": "user_demo",
+    "grade": 11,
+    "interests": [
+      "coding"
+    ],
+    "goal": "job",
+    "availableTimePerDay": 90,
+    "preferredDays": 6,
+    "behaviorMetrics": {
+      "completionRate": 0.5,
+      "streak": 0,
+      "consistencyScore": 50
+    }
+  },
+  {
+    "id": "user_1774289174",
+    "availableTimePerDay": 120,
+    "preferredDays": 6,
+    "behaviorMetrics": {
+      "completionRate": 0.5,
+      "streak": 0,
+      "consistencyScore": 50
+    },
+    "interests": [
+      "coding",
+      "data"
+    ],
+    "goal": "job",
+    "grade": 12
+  },
+  {
+    "id": "smoke_19d1be68409",
+    "grade": 11,
+    "interests": [
+      "coding",
+      "design"
+    ],
+    "goal": "job",
+    "availableTimePerDay": 90,
+    "preferredDays": 6,
+    "behaviorMetrics": {
+      "completionRate": 0.5,
+      "streak": 0,
+      "consistencyScore": 50
+    }
+  },
+  {
+    "id": "user_19d1bf22d69",
+    "grade": 11,
+    "interests": [
+      "design"
+    ],
+    "goal": "job",
+    "availableTimePerDay": 90,
+    "preferredDays": 6,
+    "behaviorMetrics": {
+      "completionRate": 0.5,
+      "streak": 0,
+      "consistencyScore": 50
+    }
+  },
+  {
+    "id": "user_19d1bf3ead6",
+    "grade": 11,
+    "interests": [
+      "design"
+    ],
+    "goal": "job",
+    "availableTimePerDay": 90,
+    "preferredDays": 6,
+    "behaviorMetrics": {
+      "completionRate": 0.5,
+      "streak": 0,
+      "consistencyScore": 50
+    }
+  },
+  {
+    "id": "user_19d1bf6097f",
+    "grade": 11,
+    "interests": [
+      "design"
+    ],
+    "goal": "job",
+    "availableTimePerDay": 90,
+    "preferredDays": 6,
+    "behaviorMetrics": {
+      "completionRate": 0.5,
+      "streak": 0,
+      "consistencyScore": 50
+    }
+  },
+  {
+    "id": "user_19d1bf6f00d",
+    "grade": 12,
+    "interests": [
+      "coding",
+      "design",
+      "business",
+      "content"
+    ],
+    "goal": "job",
+    "availableTimePerDay": 90,
+    "preferredDays": 6,
+    "behaviorMetrics": {
+      "completionRate": 0.5,
+      "streak": 0,
+      "consistencyScore": 50
+    }
+  }
+]

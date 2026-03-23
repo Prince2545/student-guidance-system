@@ -1,0 +1,119 @@
+[
+  {
+    "id": "progress_df4c9c304eb68_19d1bc90145",
+    "userId": "user_demo",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-23",
+        "completedTaskIds": [
+          "task_skill_design_ui"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_01b738fa22431_19d1be042ff",
+    "userId": "user_1774289174",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-23",
+        "completedTaskIds": [
+          "task_skill_coding_js"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_11108e2d4a439_19d1be684e3",
+    "userId": "smoke_19d1be68409",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-23",
+        "completedTaskIds": [
+          "task_skill_design_ui"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_2d6fb3be4eaec_19d1bf234b5",
+    "userId": "user_19d1bf22d69",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-23",
+        "completedTaskIds": [
+          "task_skill_design_ui"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_e5552b4e40992_19d1bf3f2ff",
+    "userId": "user_19d1bf3ead6",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-23",
+        "completedTaskIds": [
+          "task_skill_design_ui"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_c80f852f4a2c6_19d1bf61229",
+    "userId": "user_19d1bf6097f",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-23",
+        "completedTaskIds": [
+          "task_skill_design_ui"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_31894528374b_19d1bf7ca17",
+    "userId": "user_19d1bf6f00d",
+    "behaviorMetrics": {
+      "completionRate": 0,
+      "streak": 0,
+      "consistencyScore": 0
+    },
+    "history": [
+      {
+        "date": "2026-03-23",
+        "completedTaskIds": []
+      }
+    ]
+  }
+]

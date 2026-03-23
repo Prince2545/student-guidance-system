@@ -1,0 +1,31 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build and test artifacts
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+*.png
+*.jpg
+*.jpeg
+
+# Secrets and local keys
+*.pem
+*.key
+test.txt
