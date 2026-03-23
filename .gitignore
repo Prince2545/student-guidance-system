@@ -24,6 +24,7 @@ test-results/
 *.png
 *.jpg
 *.jpeg
+!docs/screenshots/*.png
 
 # Secrets and local keys
 *.pem
