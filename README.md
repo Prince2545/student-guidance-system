@@ -16,15 +16,15 @@ This version is designed for a global audience (students, mentors, and schools w
 
 ### 1) Onboarding Flow
 
-![Onboarding flow](docs/screenshots/01-onboarding.png)
+![Onboarding flow](https://github.com/Prince2545/student-guidance-system/blob/main/docs/screenshots/01-onboarding.png?raw=1)
 
 ### 2) Personalized Dashboard (Today Plan)
 
-![Today plan dashboard](docs/screenshots/02-dashboard-today.png)
+![Today plan dashboard](https://github.com/Prince2545/student-guidance-system/blob/main/docs/screenshots/02-dashboard-today.png?raw=1)
 
 ### 3) Roadmap View
 
-![Roadmap view](docs/screenshots/03-roadmap.png)
+![Roadmap view](https://github.com/Prince2545/student-guidance-system/blob/main/docs/screenshots/03-roadmap.png?raw=1)
 
 ## Who This Is For (Global Use)
 
