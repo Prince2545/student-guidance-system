@@ -3,6 +3,8 @@ import { assertProgressUpdate, badRequest } from "../models/schemas.js";
 import { getPlanById, upsertPlan } from "../repositories/plan.repo.js";
 import { getProgressByUserId, upsertProgress } from "../repositories/progress.repo.js";
 import { applyProgressUpdate, suggestAdaptiveDifficulty } from "../services/progress.service.js";
+import { getTaskById } from "../repositories/task-work.repo.js";
+import { upsertPortfolioArtifact } from "../repositories/portfolio.repo.js";
 
 export function updateProgress(req, res, next) {
   try {
@@ -25,6 +27,14 @@ export function updateProgress(req, res, next) {
 
     const updated = applyProgressUpdate({ progress, taskId, completed, dateISO: new Date().toISOString() });
     upsertProgress(updated);
+
+    // If the completed task is marked as a portfolio artifact, persist it for the portfolio dashboard.
+    if (completed) {
+      const task = getTaskById(taskId);
+      if (task && task.ownerId === userId && task.portfolioArtifact) {
+        upsertPortfolioArtifact({ userId, task });
+      }
+    }
     res.json({
       data: { progress: updated, adaptive: suggestAdaptiveDifficulty(updated.behaviorMetrics) },
       meta: { ts: new Date().toISOString(), version: "v1" }

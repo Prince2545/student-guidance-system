@@ -3,8 +3,17 @@ import { clamp } from "../util/scoring.js";
 function isPrevDay(dateA, dateB) {
   const a = new Date(`${dateA}T00:00:00`);
   const b = new Date(`${dateB}T00:00:00`);
-  const diff = (b - a) / (1000 * 60 * 60 * 24);
-  return diff === 1;
+  const next = new Date(a);
+  next.setDate(a.getDate() + 1);
+  return next.toDateString() === b.toDateString();
+}
+
+function toLocalYMD(dateISO) {
+  const d = new Date(dateISO);
+  const yyyy = d.getFullYear();
+  const mm = String(d.getMonth() + 1).padStart(2, "0");
+  const dd = String(d.getDate()).padStart(2, "0");
+  return `${yyyy}-${mm}-${dd}`;
 }
 
 function computeStreak(history) {
@@ -40,7 +49,7 @@ export function computeBehaviorMetrics(history) {
 }
 
 export function applyProgressUpdate({ progress, taskId, completed, dateISO }) {
-  const date = dateISO.slice(0, 10);
+  const date = toLocalYMD(dateISO);
   const history = progress.history || [];
   let day = history.find((h) => h.date === date);
   if (!day) {

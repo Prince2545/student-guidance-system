@@ -1,0 +1,3174 @@
+[
+  {
+    "id": "career_test_acct_eaf07e99be13b_19d2391ab7b",
+    "userId": "acct_eaf07e99be13b_19d2391ab7b",
+    "updatedAt": "2026-03-25T05:57:22.525Z",
+    "createdAt": "2026-03-25T05:57:22.525Z",
+    "testRun": {
+      "id": "career_run_52dbcc73a3f98_19d2391abdd",
+      "userId": "acct_eaf07e99be13b_19d2391ab7b",
+      "createdAt": "2026-03-25T05:57:22.525Z",
+      "updatedAt": "2026-03-25T05:57:22.525Z",
+      "responses": {
+        "phase1Tags": [
+          "engineering",
+          "design",
+          "business"
+        ],
+        "phase2Traits": {
+          "machines": 3,
+          "people": 1,
+          "ideas": 2,
+          "analysis": 2,
+          "creativity": 2
+        },
+        "phase3Traits": {
+          "experiments": 2,
+          "analysis": 2,
+          "leadership": 1
+        },
+        "skipped": {}
+      },
+      "analysis": {
+        "interestDistribution": {
+          "labels": [
+            "engineering",
+            "design",
+            "business"
+          ],
+          "values": [
+            33.333333333333336,
+            33.333333333333336,
+            33.333333333333336
+          ]
+        },
+        "subjectStreamSuggestion": "Commerce",
+        "ranked": [
+          {
+            "careerId": "system_analyst",
+            "careerName": "Systems Analyst",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 58,
+            "confidence": 58,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "business"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "machines",
+                "people"
+              ]
+            }
+          },
+          {
+            "careerId": "business_analyst",
+            "careerName": "Business Analyst",
+            "subjectStream": "Commerce",
+            "matchPercent": 53,
+            "confidence": 53,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "business"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "people",
+                "leadership"
+              ]
+            }
+          },
+          {
+            "careerId": "architect",
+            "careerName": "Architect",
+            "subjectStream": "Design",
+            "matchPercent": 53,
+            "confidence": 53,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "design"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "ideas",
+                "creativity"
+              ]
+            }
+          },
+          {
+            "careerId": "product_manager",
+            "careerName": "Product Manager",
+            "subjectStream": "Commerce",
+            "matchPercent": 50,
+            "confidence": 50,
+            "whyMatches": {
+              "matchedTags": [
+                "design",
+                "business"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "leadership",
+                "people"
+              ]
+            }
+          },
+          {
+            "careerId": "biomedical_engineer",
+            "careerName": "Biomedical Engineer",
+            "subjectStream": "Science",
+            "matchPercent": 49,
+            "confidence": 49,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "machines",
+                "experiments"
+              ]
+            }
+          }
+        ],
+        "analysisMeta": {
+          "skipped": {
+            "phase2": false,
+            "phase3": false
+          },
+          "totalCareers": 51
+        }
+      }
+    }
+  },
+  {
+    "id": "career_test_acct_f50f0ba808f87_19d23a64420",
+    "userId": "acct_f50f0ba808f87_19d23a64420",
+    "updatedAt": "2026-03-25T06:19:52.301Z",
+    "createdAt": "2026-03-25T06:19:52.301Z",
+    "testRun": {
+      "id": "career_run_9a9e04540fd21_19d23a6446c",
+      "userId": "acct_f50f0ba808f87_19d23a64420",
+      "createdAt": "2026-03-25T06:19:52.300Z",
+      "updatedAt": "2026-03-25T06:19:52.300Z",
+      "responses": {
+        "phase1Tags": [
+          "engineering",
+          "design",
+          "business"
+        ],
+        "phase2Traits": {
+          "machines": 3,
+          "people": 1,
+          "ideas": 2,
+          "analysis": 2,
+          "creativity": 2
+        },
+        "phase3Traits": {
+          "experiments": 2,
+          "analysis": 2,
+          "leadership": 1
+        },
+        "skipped": {
+          "phase2": false,
+          "phase3": false
+        }
+      },
+      "analysis": {
+        "interestDistribution": {
+          "labels": [
+            "engineering",
+            "design",
+            "business"
+          ],
+          "values": [
+            33.333333333333336,
+            33.333333333333336,
+            33.333333333333336
+          ]
+        },
+        "subjectStreamSuggestion": "Commerce",
+        "ranked": [
+          {
+            "careerId": "system_analyst",
+            "careerName": "Systems Analyst",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 58,
+            "confidence": 58,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "business"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "machines",
+                "people"
+              ]
+            }
+          },
+          {
+            "careerId": "business_analyst",
+            "careerName": "Business Analyst",
+            "subjectStream": "Commerce",
+            "matchPercent": 53,
+            "confidence": 53,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "business"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "people",
+                "leadership"
+              ]
+            }
+          },
+          {
+            "careerId": "architect",
+            "careerName": "Architect",
+            "subjectStream": "Design",
+            "matchPercent": 53,
+            "confidence": 53,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "design"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "ideas",
+                "creativity"
+              ]
+            }
+          },
+          {
+            "careerId": "product_manager",
+            "careerName": "Product Manager",
+            "subjectStream": "Commerce",
+            "matchPercent": 50,
+            "confidence": 50,
+            "whyMatches": {
+              "matchedTags": [
+                "design",
+                "business"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "leadership",
+                "people"
+              ]
+            }
+          },
+          {
+            "careerId": "biomedical_engineer",
+            "careerName": "Biomedical Engineer",
+            "subjectStream": "Science",
+            "matchPercent": 49,
+            "confidence": 49,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "machines",
+                "experiments"
+              ]
+            }
+          }
+        ],
+        "analysisMeta": {
+          "skipped": {
+            "phase2": false,
+            "phase3": false
+          },
+          "totalCareers": 51
+        }
+      }
+    }
+  },
+  {
+    "id": "career_test_acct_c4e728ef55fc2_19d23d59de2",
+    "userId": "acct_c4e728ef55fc2_19d23d59de2",
+    "updatedAt": "2026-03-25T07:11:39.402Z",
+    "createdAt": "2026-03-25T07:11:39.402Z",
+    "testRun": {
+      "id": "career_run_c00a8badf1625_19d23d5ad89",
+      "userId": "acct_c4e728ef55fc2_19d23d59de2",
+      "createdAt": "2026-03-25T07:11:39.401Z",
+      "updatedAt": "2026-03-25T07:11:39.401Z",
+      "responses": {
+        "phase1Tags": [
+          "general",
+          "healthcare",
+          "engineering",
+          "design"
+        ],
+        "phase2Traits": {},
+        "phase3Traits": {
+          "analysis": 5,
+          "structure": 5
+        },
+        "skipped": {
+          "phase2": true,
+          "phase3": false
+        }
+      },
+      "analysis": {
+        "interestDistribution": {
+          "labels": [
+            "general",
+            "healthcare",
+            "engineering",
+            "design"
+          ],
+          "values": [
+            25,
+            25,
+            25,
+            25
+          ]
+        },
+        "subjectStreamSuggestion": "Science",
+        "ranked": [
+          {
+            "careerId": "biomedical_engineer",
+            "careerName": "Biomedical Engineer",
+            "subjectStream": "Science",
+            "matchPercent": 35,
+            "confidence": 35,
+            "whyMatches": {
+              "matchedTags": [
+                "healthcare",
+                "engineering"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "architect",
+            "careerName": "Architect",
+            "subjectStream": "Design",
+            "matchPercent": 34,
+            "confidence": 34,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "design"
+              ],
+              "matchedTraits": [
+                "structure",
+                "analysis"
+              ]
+            }
+          },
+          {
+            "careerId": "software_tester",
+            "careerName": "Software Tester / QA Engineer",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 30,
+            "confidence": 30,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering"
+              ],
+              "matchedTraits": [
+                "structure",
+                "analysis"
+              ]
+            }
+          },
+          {
+            "careerId": "forensic_scientist",
+            "careerName": "Forensic Scientist",
+            "subjectStream": "Science",
+            "matchPercent": 29,
+            "confidence": 29,
+            "whyMatches": {
+              "matchedTags": [
+                "healthcare"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "psychometrician",
+            "careerName": "Psychometrician",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 29,
+            "confidence": 29,
+            "whyMatches": {
+              "matchedTags": [
+                "healthcare"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "structure"
+              ]
+            }
+          }
+        ],
+        "analysisMeta": {
+          "skipped": {
+            "phase2": true,
+            "phase3": false
+          },
+          "totalCareers": 51
+        }
+      }
+    }
+  },
+  {
+    "id": "career_test_acct_ab37ec26b341b_19d23d6b28f",
+    "userId": "acct_ab37ec26b341b_19d23d6b28f",
+    "updatedAt": "2026-03-25T07:12:48.745Z",
+    "createdAt": "2026-03-25T07:12:48.745Z",
+    "testRun": {
+      "id": "career_run_6c251c3052276_19d23d6bc68",
+      "userId": "acct_ab37ec26b341b_19d23d6b28f",
+      "createdAt": "2026-03-25T07:12:48.744Z",
+      "updatedAt": "2026-03-25T07:12:48.744Z",
+      "responses": {
+        "phase1Tags": [
+          "engineering",
+          "design",
+          "business"
+        ],
+        "phase2Traits": {
+          "machines": 3,
+          "people": 1,
+          "ideas": 2,
+          "analysis": 2,
+          "creativity": 2
+        },
+        "phase3Traits": {
+          "experiments": 2,
+          "analysis": 2,
+          "leadership": 1
+        },
+        "skipped": {
+          "phase2": false,
+          "phase3": false
+        }
+      },
+      "analysis": {
+        "interestDistribution": {
+          "labels": [
+            "engineering",
+            "design",
+            "business"
+          ],
+          "values": [
+            33.333333333333336,
+            33.333333333333336,
+            33.333333333333336
+          ]
+        },
+        "subjectStreamSuggestion": "Commerce",
+        "ranked": [
+          {
+            "careerId": "system_analyst",
+            "careerName": "Systems Analyst",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 58,
+            "confidence": 58,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "business"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "machines",
+                "people"
+              ]
+            }
+          },
+          {
+            "careerId": "business_analyst",
+            "careerName": "Business Analyst",
+            "subjectStream": "Commerce",
+            "matchPercent": 53,
+            "confidence": 53,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "business"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "people",
+                "leadership"
+              ]
+            }
+          },
+          {
+            "careerId": "architect",
+            "careerName": "Architect",
+            "subjectStream": "Design",
+            "matchPercent": 53,
+            "confidence": 53,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "design"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "ideas",
+                "creativity"
+              ]
+            }
+          },
+          {
+            "careerId": "product_manager",
+            "careerName": "Product Manager",
+            "subjectStream": "Commerce",
+            "matchPercent": 50,
+            "confidence": 50,
+            "whyMatches": {
+              "matchedTags": [
+                "design",
+                "business"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "leadership",
+                "people"
+              ]
+            }
+          },
+          {
+            "careerId": "biomedical_engineer",
+            "careerName": "Biomedical Engineer",
+            "subjectStream": "Science",
+            "matchPercent": 49,
+            "confidence": 49,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "machines",
+                "experiments"
+              ]
+            }
+          }
+        ],
+        "analysisMeta": {
+          "skipped": {
+            "phase2": false,
+            "phase3": false
+          },
+          "totalCareers": 51
+        }
+      }
+    }
+  },
+  {
+    "id": "career_test_acct_68a94c8100174_19d23432d2b",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "updatedAt": "2026-03-30T15:32:23.132Z",
+    "createdAt": "2026-03-25T07:17:52.097Z",
+    "testRun": {
+      "id": "career_run_aa9b47d14fce1_19d3f5fe7d3",
+      "userId": "acct_68a94c8100174_19d23432d2b",
+      "createdAt": "2026-03-30T15:32:23.123Z",
+      "updatedAt": "2026-03-30T15:32:23.123Z",
+      "responses": {
+        "phase1ImageSelections": [
+          {
+            "roleTag": "video_editor",
+            "careerId": "video_editor",
+            "scoringTag": "media",
+            "interestTags": [
+              "creative",
+              "media",
+              "tech"
+            ]
+          },
+          {
+            "roleTag": "content_creator",
+            "careerId": "content_creator",
+            "scoringTag": "media",
+            "interestTags": [
+              "creative",
+              "media",
+              "people"
+            ]
+          },
+          {
+            "roleTag": "ux_designer",
+            "careerId": "ux_designer",
+            "scoringTag": "design",
+            "interestTags": [
+              "creative",
+              "tech",
+              "people"
+            ]
+          },
+          {
+            "roleTag": "electrical_engineer",
+            "careerId": "electrical_engineer",
+            "scoringTag": "engineering",
+            "interestTags": [
+              "tech",
+              "hands-on"
+            ]
+          },
+          {
+            "roleTag": "data_scientist",
+            "careerId": "data_scientist",
+            "scoringTag": "engineering",
+            "interestTags": [
+              "tech",
+              "analysis",
+              "science"
+            ]
+          },
+          {
+            "roleTag": "electrician",
+            "careerId": "electrical_engineer",
+            "scoringTag": "construction",
+            "interestTags": [
+              "hands-on",
+              "tech"
+            ]
+          },
+          {
+            "roleTag": "architect",
+            "careerId": "architect",
+            "scoringTag": "design",
+            "interestTags": [
+              "creative",
+              "analysis",
+              "hands-on"
+            ]
+          }
+        ],
+        "phase2Responses": [
+          {
+            "questionId": "q1",
+            "selectedOptionId": "a",
+            "freeText": "",
+            "selectedOptionTraits": {
+              "structure": 2
+            }
+          },
+          {
+            "questionId": "q2",
+            "selectedOptionId": "a",
+            "freeText": "",
+            "selectedOptionTraits": {
+              "structure": 2
+            }
+          },
+          {
+            "questionId": "q3",
+            "selectedOptionId": "a",
+            "freeText": "",
+            "selectedOptionTraits": {
+              "structure": 2
+            }
+          },
+          {
+            "questionId": "q4",
+            "selectedOptionId": null,
+            "freeText": "",
+            "selectedOptionTraits": {}
+          },
+          {
+            "questionId": "q5",
+            "selectedOptionId": null,
+            "freeText": "",
+            "selectedOptionTraits": {}
+          }
+        ],
+        "phase3Responses": [
+          {
+            "scenarioId": "s1",
+            "traitsHint": {
+              "structure": 2
+            },
+            "text": "I’d opt for a collaborative, project-based challenge over a traditional exam. Building something tangible—like a functional prototype or a complex simulation—proves mastery far better than memorizing facts. It’s about applying logic to real-world messiness. This hands-on approach ensures the knowledge actually sticks, turning a simple grade into a genuine, lasting skill set."
+          },
+          {
+            "scenarioId": "s2",
+            "traitsHint": {
+              "structure": 2
+            },
+            "text": "I’d opt for a collaborative, project-based challenge over a traditional exam. Building something tangible—like a functional prototype or a complex simulation—proves mastery far better than memorizing facts. It’s about applying logic to real-world messiness. This hands-on approach ensures the knowledge actually sticks, turning a simple grade into a genuine, lasting skill set."
+          },
+          {
+            "scenarioId": "s3",
+            "traitsHint": {
+              "structure": 2
+            },
+            "text": ""
+          },
+          {
+            "scenarioId": "s4",
+            "traitsHint": {
+              "structure": 2
+            },
+            "text": ""
+          }
+        ],
+        "skipped": {
+          "phase2": true,
+          "phase3": true
+        }
+      },
+      "analysis": {
+        "interestDistribution": {
+          "labels": [
+            "creative",
+            "media",
+            "tech",
+            "people",
+            "design",
+            "hands-on",
+            "engineering",
+            "analysis",
+            "science",
+            "construction"
+          ],
+          "values": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ]
+        },
+        "subjectStreamSuggestion": "Design",
+        "ranked": [
+          {
+            "careerId": "ai_software_developer",
+            "careerName": "Software Developer",
+            "subjectStream": "Design",
+            "matchPercent": 72,
+            "confidence": 72,
+            "whyMatches": {
+              "matchedTags": [],
+              "matchedTraits": []
+            },
+            "whySummary": "Responses indicate practical execution bias with strong analysis and structured planning.",
+            "signalBreakdown": {
+              "phase1Score": null,
+              "phase2Score": null,
+              "phase3Score": null,
+              "phase1InterestScore": null,
+              "phase2SignalUsed": true,
+              "phase3SignalUsed": true,
+              "weightsUsed": {
+                "w1": 0.34,
+                "w2": 0.33,
+                "w3": 0.33
+              },
+              "aiDriven": true
+            },
+            "strengthTraits": [
+              "Analytical thinking",
+              "Consistency",
+              "Task ownership"
+            ],
+            "weakAreas": [
+              "Communication clarity",
+              "Time estimation"
+            ]
+          },
+          {
+            "careerId": "ai_data_analyst",
+            "careerName": "Data Analyst",
+            "subjectStream": "Design",
+            "matchPercent": 68,
+            "confidence": 68,
+            "whyMatches": {
+              "matchedTags": [],
+              "matchedTraits": []
+            },
+            "whySummary": "Responses indicate practical execution bias with strong analysis and structured planning.",
+            "signalBreakdown": {
+              "phase1Score": null,
+              "phase2Score": null,
+              "phase3Score": null,
+              "phase1InterestScore": null,
+              "phase2SignalUsed": true,
+              "phase3SignalUsed": true,
+              "weightsUsed": {
+                "w1": 0.34,
+                "w2": 0.33,
+                "w3": 0.33
+              },
+              "aiDriven": true
+            },
+            "strengthTraits": [
+              "Analytical thinking",
+              "Consistency",
+              "Task ownership"
+            ],
+            "weakAreas": [
+              "Communication clarity",
+              "Time estimation"
+            ]
+          },
+          {
+            "careerId": "ai_product_designer",
+            "careerName": "Product Designer",
+            "subjectStream": "Design",
+            "matchPercent": 64,
+            "confidence": 64,
+            "whyMatches": {
+              "matchedTags": [],
+              "matchedTraits": []
+            },
+            "whySummary": "Responses indicate practical execution bias with strong analysis and structured planning.",
+            "signalBreakdown": {
+              "phase1Score": null,
+              "phase2Score": null,
+              "phase3Score": null,
+              "phase1InterestScore": null,
+              "phase2SignalUsed": true,
+              "phase3SignalUsed": true,
+              "weightsUsed": {
+                "w1": 0.34,
+                "w2": 0.33,
+                "w3": 0.33
+              },
+              "aiDriven": true
+            },
+            "strengthTraits": [
+              "Analytical thinking",
+              "Consistency",
+              "Task ownership"
+            ],
+            "weakAreas": [
+              "Communication clarity",
+              "Time estimation"
+            ]
+          }
+        ],
+        "personalityTraits": [
+          "Analytical thinking",
+          "Consistency",
+          "Task ownership"
+        ],
+        "phase3Analysis": {
+          "personalityType": "Practical Problem Solver",
+          "interestDomain": "General",
+          "problemSolvingStyle": "Iterative learner",
+          "keywords": [
+            "Analytical thinking",
+            "Consistency",
+            "Task ownership"
+          ]
+        },
+        "learningStyle": "Balanced learner",
+        "strengths": [
+          "Analytical thinking",
+          "Consistency",
+          "Task ownership"
+        ],
+        "weaknesses": [
+          "Communication clarity",
+          "Time estimation"
+        ],
+        "analysisMeta": {
+          "skipped": {
+            "phase2": true,
+            "phase3": true
+          },
+          "totalCareers": 51,
+          "aiDriven": true
+        }
+      }
+    }
+  },
+  {
+    "id": "career_test_acct_5c9f5817963f7_19d2425b4b2",
+    "userId": "acct_5c9f5817963f7_19d2425b4b2",
+    "updatedAt": "2026-03-25T08:39:04.203Z",
+    "createdAt": "2026-03-25T08:39:04.203Z",
+    "testRun": {
+      "id": "career_run_543c27bd0ceae_19d2425b50a",
+      "userId": "acct_5c9f5817963f7_19d2425b4b2",
+      "createdAt": "2026-03-25T08:39:04.202Z",
+      "updatedAt": "2026-03-25T08:39:04.202Z",
+      "responses": {
+        "phase1ImageSelections": [
+          "engineering",
+          "design",
+          "business",
+          "healthcare",
+          "research",
+          "media",
+          "general"
+        ],
+        "phase2Responses": [
+          {
+            "questionId": "q_free_time",
+            "selectedOptionId": "machines_build",
+            "freeText": "I enjoy building and fixing things. I like structured thinking and learning from data.",
+            "selectedOptionTraits": {
+              "machines": 3,
+              "analysis": 2,
+              "structure": 1
+            }
+          },
+          {
+            "questionId": "q_work_style",
+            "selectedOptionId": "ideas",
+            "freeText": "I want to create and write ideas. I also enjoy sharing what I learn.",
+            "selectedOptionTraits": {
+              "ideas": 3,
+              "creativity": 3
+            }
+          },
+          {
+            "questionId": "q_problem_create",
+            "selectedOptionId": "both",
+            "freeText": "I combine analyzing with experimenting and improving as I go.",
+            "selectedOptionTraits": {
+              "analysis": 2,
+              "ideas": 2,
+              "experiments": 2,
+              "structure": 1
+            }
+          }
+        ],
+        "phase3Responses": [
+          {
+            "scenarioId": "sc_problem",
+            "traitsHint": {
+              "analysis": 2,
+              "structure": 2,
+              "experiments": 1
+            },
+            "text": "I would break the problem into smaller pieces, write hypotheses, and create a plan with clear checkpoints. Then I would prototype a solution and validate it with evidence, iterating based on what I learn."
+          }
+        ],
+        "skipped": {
+          "phase2": false,
+          "phase3": false
+        }
+      },
+      "analysis": {
+        "interestDistribution": {
+          "labels": [
+            "engineering",
+            "design",
+            "business",
+            "healthcare",
+            "research",
+            "media",
+            "general"
+          ],
+          "values": [
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286
+          ]
+        },
+        "subjectStreamSuggestion": "ComputerScience",
+        "ranked": [
+          {
+            "careerId": "data_scientist",
+            "careerName": "Data Scientist",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 52,
+            "confidence": 52,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "ideas",
+                "machines"
+              ]
+            }
+          },
+          {
+            "careerId": "biostatistician",
+            "careerName": "Biostatistician",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 47,
+            "confidence": 47,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "structure",
+                "machines"
+              ]
+            }
+          },
+          {
+            "careerId": "biomedical_engineer",
+            "careerName": "Biomedical Engineer",
+            "subjectStream": "Science",
+            "matchPercent": 46,
+            "confidence": 46,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "healthcare"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "machines",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "robotics_engineer",
+            "careerName": "Robotics Engineer",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 45,
+            "confidence": 45,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "machines",
+                "experiments"
+              ]
+            }
+          },
+          {
+            "careerId": "scientist",
+            "careerName": "Scientist (Generalist)",
+            "subjectStream": "Science",
+            "matchPercent": 45,
+            "confidence": 45,
+            "whyMatches": {
+              "matchedTags": [
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "ideas",
+                "experiments"
+              ]
+            }
+          }
+        ],
+        "personalityTraits": [
+          "Ideas & ideation",
+          "Analytical thinking",
+          "Planning & structure"
+        ],
+        "learningStyle": "Idea-driven learner",
+        "strengths": [
+          "Ideas & ideation",
+          "Analytical thinking",
+          "Planning & structure"
+        ],
+        "weaknesses": [
+          "Creativity",
+          "Experimentation",
+          "Technical systems"
+        ],
+        "analysisMeta": {
+          "skipped": {
+            "phase2": false,
+            "phase3": false
+          },
+          "totalCareers": 51
+        }
+      }
+    }
+  },
+  {
+    "id": "career_test_acct_7537089a94355_19d242a1313",
+    "userId": "acct_7537089a94355_19d242a1313",
+    "updatedAt": "2026-03-25T08:44:06.227Z",
+    "createdAt": "2026-03-25T08:44:06.227Z",
+    "testRun": {
+      "id": "career_run_cecadac92a989_19d242a50d1",
+      "userId": "acct_7537089a94355_19d242a1313",
+      "createdAt": "2026-03-25T08:44:06.225Z",
+      "updatedAt": "2026-03-25T08:44:06.225Z",
+      "responses": {
+        "phase1ImageSelections": [
+          "general",
+          "construction",
+          "research",
+          "healthcare",
+          "media",
+          "media",
+          "healthcare"
+        ],
+        "phase2Responses": [
+          {
+            "questionId": "q_work_style",
+            "selectedOptionId": "people",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "people": 3
+            }
+          },
+          {
+            "questionId": "q_risk",
+            "selectedOptionId": "explore",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "experiments": 3,
+              "ideas": 2,
+              "creativity": 2
+            }
+          },
+          {
+            "questionId": "q_learning",
+            "selectedOptionId": "practice",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "experiments": 3,
+              "machines": 1,
+              "analysis": 1
+            }
+          },
+          {
+            "questionId": "q_quality",
+            "selectedOptionId": "accuracy",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "analysis": 3,
+              "structure": 3
+            }
+          },
+          {
+            "questionId": "q_story",
+            "selectedOptionId": "writing",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "ideas": 2,
+              "creativity": 2,
+              "analysis": 2
+            }
+          },
+          {
+            "questionId": "q_free_time",
+            "selectedOptionId": "people_service",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "people": 3,
+              "service": 3,
+              "empathy": 2
+            }
+          },
+          {
+            "questionId": "q_problem_create",
+            "selectedOptionId": "solve",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "analysis": 3,
+              "experiments": 1,
+              "structure": 2
+            }
+          }
+        ],
+        "phase3Responses": [
+          {
+            "scenarioId": "sc_problem",
+            "traitsHint": {
+              "analysis": 2,
+              "structure": 2,
+              "experiments": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_learning",
+            "traitsHint": {
+              "structure": 2,
+              "analysis": 2,
+              "people": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_collision",
+            "traitsHint": {
+              "experiments": 2,
+              "creativity": 2,
+              "analysis": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_uncertainty",
+            "traitsHint": {
+              "analysis": 2,
+              "leadership": 1,
+              "structure": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_collab",
+            "traitsHint": {
+              "people": 2,
+              "leadership": 1,
+              "service": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          }
+        ],
+        "skipped": {}
+      },
+      "analysis": {
+        "interestDistribution": {
+          "labels": [
+            "general",
+            "construction",
+            "research",
+            "healthcare",
+            "media"
+          ],
+          "values": [
+            20,
+            20,
+            20,
+            20,
+            20
+          ]
+        },
+        "subjectStreamSuggestion": "Science",
+        "ranked": [
+          {
+            "careerId": "forensic_scientist",
+            "careerName": "Forensic Scientist",
+            "subjectStream": "Science",
+            "matchPercent": 61,
+            "confidence": 61,
+            "whyMatches": {
+              "matchedTags": [
+                "research",
+                "healthcare",
+                "healthcare"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "psychometrician",
+            "careerName": "Psychometrician",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 60,
+            "confidence": 60,
+            "whyMatches": {
+              "matchedTags": [
+                "research",
+                "healthcare",
+                "healthcare"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "environmental_chemist",
+            "careerName": "Environmental Chemist",
+            "subjectStream": "Science",
+            "matchPercent": 56,
+            "confidence": 56,
+            "whyMatches": {
+              "matchedTags": [
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "scientist",
+            "careerName": "Scientist (Generalist)",
+            "subjectStream": "Science",
+            "matchPercent": 54,
+            "confidence": 54,
+            "whyMatches": {
+              "matchedTags": [
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "environmental_scientist",
+            "careerName": "Environmental Scientist",
+            "subjectStream": "Science",
+            "matchPercent": 52,
+            "confidence": 52,
+            "whyMatches": {
+              "matchedTags": [
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          }
+        ],
+        "personalityTraits": [
+          "Analytical thinking",
+          "Experimentation",
+          "Planning & structure"
+        ],
+        "learningStyle": "Analytical thinker",
+        "strengths": [
+          "Analytical thinking",
+          "Experimentation",
+          "Planning & structure"
+        ],
+        "weaknesses": [
+          "Leadership & coordination",
+          "Empathy & understanding",
+          "Service mindset"
+        ],
+        "analysisMeta": {
+          "skipped": {
+            "phase2": false,
+            "phase3": false
+          },
+          "totalCareers": 51
+        }
+      }
+    }
+  },
+  {
+    "id": "career_test_acct_2f9a10b03faff_19d242cad2d",
+    "userId": "acct_2f9a10b03faff_19d242cad2d",
+    "updatedAt": "2026-03-25T08:46:56.599Z",
+    "createdAt": "2026-03-25T08:46:56.599Z",
+    "testRun": {
+      "id": "career_run_158cb0ad2f033_19d242cea55",
+      "userId": "acct_2f9a10b03faff_19d242cad2d",
+      "createdAt": "2026-03-25T08:46:56.597Z",
+      "updatedAt": "2026-03-25T08:46:56.597Z",
+      "responses": {
+        "phase1ImageSelections": [
+          "media",
+          "healthcare",
+          "construction",
+          "healthcare",
+          "construction",
+          "agriculture",
+          "design"
+        ],
+        "phase2Responses": [
+          {
+            "questionId": "q_risk",
+            "selectedOptionId": "explore",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "experiments": 3,
+              "ideas": 2,
+              "creativity": 2
+            }
+          },
+          {
+            "questionId": "q_problem_create",
+            "selectedOptionId": "solve",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "analysis": 3,
+              "experiments": 1,
+              "structure": 2
+            }
+          },
+          {
+            "questionId": "q_free_time",
+            "selectedOptionId": "people_service",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "people": 3,
+              "service": 3,
+              "empathy": 2
+            }
+          },
+          {
+            "questionId": "q_learning",
+            "selectedOptionId": "practice",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "experiments": 3,
+              "machines": 1,
+              "analysis": 1
+            }
+          },
+          {
+            "questionId": "q_collab",
+            "selectedOptionId": "team",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "people": 3,
+              "leadership": 2,
+              "service": 1
+            }
+          },
+          {
+            "questionId": "q_story",
+            "selectedOptionId": "writing",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "ideas": 2,
+              "creativity": 2,
+              "analysis": 2
+            }
+          },
+          {
+            "questionId": "q_work_style",
+            "selectedOptionId": "people",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "people": 3
+            }
+          }
+        ],
+        "phase3Responses": [
+          {
+            "scenarioId": "sc_collision",
+            "traitsHint": {
+              "experiments": 2,
+              "creativity": 2,
+              "analysis": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_learning",
+            "traitsHint": {
+              "structure": 2,
+              "analysis": 2,
+              "people": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_collab",
+            "traitsHint": {
+              "people": 2,
+              "leadership": 1,
+              "service": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_problem",
+            "traitsHint": {
+              "analysis": 2,
+              "structure": 2,
+              "experiments": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_uncertainty",
+            "traitsHint": {
+              "analysis": 2,
+              "leadership": 1,
+              "structure": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          }
+        ],
+        "skipped": {}
+      },
+      "analysis": {
+        "interestDistribution": {
+          "labels": [
+            "media",
+            "healthcare",
+            "construction",
+            "agriculture",
+            "design"
+          ],
+          "values": [
+            20,
+            20,
+            20,
+            20,
+            20
+          ]
+        },
+        "subjectStreamSuggestion": "Science",
+        "ranked": [
+          {
+            "careerId": "agro_processor",
+            "careerName": "Agri-Processor (Food/Agri Processing)",
+            "subjectStream": "Science",
+            "matchPercent": 57,
+            "confidence": 57,
+            "whyMatches": {
+              "matchedTags": [
+                "healthcare",
+                "healthcare",
+                "agriculture"
+              ],
+              "matchedTraits": [
+                "experiments",
+                "analysis",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "food_technologist",
+            "careerName": "Food Technologist",
+            "subjectStream": "Science",
+            "matchPercent": 55,
+            "confidence": 55,
+            "whyMatches": {
+              "matchedTags": [
+                "healthcare",
+                "healthcare",
+                "agriculture"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "forensic_scientist",
+            "careerName": "Forensic Scientist",
+            "subjectStream": "Science",
+            "matchPercent": 51,
+            "confidence": 51,
+            "whyMatches": {
+              "matchedTags": [
+                "healthcare",
+                "healthcare"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "psychometrician",
+            "careerName": "Psychometrician",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 50,
+            "confidence": 50,
+            "whyMatches": {
+              "matchedTags": [
+                "healthcare",
+                "healthcare"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "agricultural_scientist",
+            "careerName": "Agricultural Scientist",
+            "subjectStream": "Science",
+            "matchPercent": 49,
+            "confidence": 49,
+            "whyMatches": {
+              "matchedTags": [
+                "agriculture"
+              ],
+              "matchedTraits": [
+                "experiments",
+                "analysis",
+                "structure"
+              ]
+            }
+          }
+        ],
+        "personalityTraits": [
+          "Experimentation",
+          "Analytical thinking",
+          "Ideas & ideation"
+        ],
+        "learningStyle": "Hands-on explorer",
+        "strengths": [
+          "Experimentation",
+          "Analytical thinking",
+          "Ideas & ideation"
+        ],
+        "weaknesses": [
+          "Empathy & understanding",
+          "Leadership & coordination",
+          "Service mindset"
+        ],
+        "analysisMeta": {
+          "skipped": {
+            "phase2": false,
+            "phase3": false
+          },
+          "totalCareers": 51
+        }
+      }
+    }
+  },
+  {
+    "id": "career_test_acct_c74b95c0a467a_19d242e877b",
+    "userId": "acct_c74b95c0a467a_19d242e877b",
+    "updatedAt": "2026-03-25T08:48:57.326Z",
+    "createdAt": "2026-03-25T08:48:57.326Z",
+    "testRun": {
+      "id": "career_run_f18f9604464e_19d242ec1e2",
+      "userId": "acct_c74b95c0a467a_19d242e877b",
+      "createdAt": "2026-03-25T08:48:57.314Z",
+      "updatedAt": "2026-03-25T08:48:57.314Z",
+      "responses": {
+        "phase1ImageSelections": [
+          "healthcare",
+          "research",
+          "design",
+          "general",
+          "design",
+          "media",
+          "general"
+        ],
+        "phase2Responses": [
+          {
+            "questionId": "q_quality",
+            "selectedOptionId": "accuracy",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "analysis": 3,
+              "structure": 3
+            }
+          },
+          {
+            "questionId": "q_collab",
+            "selectedOptionId": "team",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "people": 3,
+              "leadership": 2,
+              "service": 1
+            }
+          },
+          {
+            "questionId": "q_work_style",
+            "selectedOptionId": "people",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "people": 3
+            }
+          },
+          {
+            "questionId": "q_learning",
+            "selectedOptionId": "practice",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "experiments": 3,
+              "machines": 1,
+              "analysis": 1
+            }
+          },
+          {
+            "questionId": "q_free_time",
+            "selectedOptionId": "people_service",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "people": 3,
+              "service": 3,
+              "empathy": 2
+            }
+          },
+          {
+            "questionId": "q_story",
+            "selectedOptionId": "writing",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "ideas": 2,
+              "creativity": 2,
+              "analysis": 2
+            }
+          },
+          {
+            "questionId": "q_risk",
+            "selectedOptionId": "explore",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "experiments": 3,
+              "ideas": 2,
+              "creativity": 2
+            }
+          }
+        ],
+        "phase3Responses": [
+          {
+            "scenarioId": "sc_learning",
+            "traitsHint": {
+              "structure": 2,
+              "analysis": 2,
+              "people": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_collision",
+            "traitsHint": {
+              "experiments": 2,
+              "creativity": 2,
+              "analysis": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_collab",
+            "traitsHint": {
+              "people": 2,
+              "leadership": 1,
+              "service": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_problem",
+            "traitsHint": {
+              "analysis": 2,
+              "structure": 2,
+              "experiments": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_uncertainty",
+            "traitsHint": {
+              "analysis": 2,
+              "leadership": 1,
+              "structure": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          }
+        ],
+        "skipped": {}
+      },
+      "analysis": {
+        "interestDistribution": {
+          "labels": [
+            "healthcare",
+            "research",
+            "design",
+            "general",
+            "media"
+          ],
+          "values": [
+            20,
+            20,
+            20,
+            20,
+            20
+          ]
+        },
+        "subjectStreamSuggestion": "Science",
+        "ranked": [
+          {
+            "careerId": "forensic_scientist",
+            "careerName": "Forensic Scientist",
+            "subjectStream": "Science",
+            "matchPercent": 62,
+            "confidence": 62,
+            "whyMatches": {
+              "matchedTags": [
+                "healthcare",
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "psychometrician",
+            "careerName": "Psychometrician",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 61,
+            "confidence": 61,
+            "whyMatches": {
+              "matchedTags": [
+                "healthcare",
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "environmental_chemist",
+            "careerName": "Environmental Chemist",
+            "subjectStream": "Science",
+            "matchPercent": 56,
+            "confidence": 56,
+            "whyMatches": {
+              "matchedTags": [
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "scientist",
+            "careerName": "Scientist (Generalist)",
+            "subjectStream": "Science",
+            "matchPercent": 54,
+            "confidence": 54,
+            "whyMatches": {
+              "matchedTags": [
+                "research"
+              ],
+              "matchedTraits": [
+                "experiments",
+                "analysis",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "environmental_scientist",
+            "careerName": "Environmental Scientist",
+            "subjectStream": "Science",
+            "matchPercent": 52,
+            "confidence": 52,
+            "whyMatches": {
+              "matchedTags": [
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          }
+        ],
+        "personalityTraits": [
+          "Experimentation",
+          "Analytical thinking",
+          "Ideas & ideation"
+        ],
+        "learningStyle": "Hands-on explorer",
+        "strengths": [
+          "Experimentation",
+          "Analytical thinking",
+          "Ideas & ideation"
+        ],
+        "weaknesses": [
+          "Empathy & understanding",
+          "Leadership & coordination",
+          "Service mindset"
+        ],
+        "analysisMeta": {
+          "skipped": {
+            "phase2": false,
+            "phase3": false
+          },
+          "totalCareers": 51
+        }
+      }
+    }
+  },
+  {
+    "id": "career_test_acct_6cb604061a445_19d24519911",
+    "userId": "acct_6cb604061a445_19d24519911",
+    "updatedAt": "2026-03-25T09:27:00.719Z",
+    "createdAt": "2026-03-25T09:27:00.719Z",
+    "testRun": {
+      "id": "career_run_1c2995e7e39a9_19d2451996d",
+      "userId": "acct_6cb604061a445_19d24519911",
+      "createdAt": "2026-03-25T09:27:00.717Z",
+      "updatedAt": "2026-03-25T09:27:00.717Z",
+      "responses": {
+        "phase1ImageSelections": [
+          "engineering",
+          "design",
+          "business",
+          "healthcare",
+          "research",
+          "media",
+          "general"
+        ],
+        "phase2Responses": [
+          {
+            "questionId": "q_free_time",
+            "selectedOptionId": "machines_build",
+            "freeText": "I enjoy building and fixing things. I like structured thinking and learning from data.",
+            "selectedOptionTraits": {
+              "machines": 3,
+              "analysis": 2,
+              "structure": 1
+            }
+          },
+          {
+            "questionId": "q_work_style",
+            "selectedOptionId": "ideas",
+            "freeText": "I want to create and write ideas. I also enjoy sharing what I learn.",
+            "selectedOptionTraits": {
+              "ideas": 3,
+              "creativity": 3
+            }
+          },
+          {
+            "questionId": "q_problem_create",
+            "selectedOptionId": "both",
+            "freeText": "I combine analyzing with experimenting and improving as I go.",
+            "selectedOptionTraits": {
+              "analysis": 2,
+              "ideas": 2,
+              "experiments": 2,
+              "structure": 1
+            }
+          }
+        ],
+        "phase3Responses": [
+          {
+            "scenarioId": "sc_problem",
+            "traitsHint": {
+              "analysis": 2,
+              "structure": 2,
+              "experiments": 1
+            },
+            "text": "I would break the problem into smaller pieces, write hypotheses, and create a plan with clear checkpoints. Then I would prototype a solution and validate it with evidence, iterating based on what I learn."
+          }
+        ],
+        "skipped": {
+          "phase2": false,
+          "phase3": false
+        }
+      },
+      "analysis": {
+        "interestDistribution": {
+          "labels": [
+            "engineering",
+            "design",
+            "business",
+            "healthcare",
+            "research",
+            "media",
+            "general"
+          ],
+          "values": [
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286
+          ]
+        },
+        "subjectStreamSuggestion": "ComputerScience",
+        "ranked": [
+          {
+            "careerId": "data_scientist",
+            "careerName": "Data Scientist",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 52,
+            "confidence": 52,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "ideas",
+                "machines"
+              ]
+            }
+          },
+          {
+            "careerId": "biostatistician",
+            "careerName": "Biostatistician",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 47,
+            "confidence": 47,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "structure",
+                "machines"
+              ]
+            }
+          },
+          {
+            "careerId": "biomedical_engineer",
+            "careerName": "Biomedical Engineer",
+            "subjectStream": "Science",
+            "matchPercent": 46,
+            "confidence": 46,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "healthcare"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "machines",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "robotics_engineer",
+            "careerName": "Robotics Engineer",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 45,
+            "confidence": 45,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "machines",
+                "experiments"
+              ]
+            }
+          },
+          {
+            "careerId": "scientist",
+            "careerName": "Scientist (Generalist)",
+            "subjectStream": "Science",
+            "matchPercent": 45,
+            "confidence": 45,
+            "whyMatches": {
+              "matchedTags": [
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "ideas",
+                "experiments"
+              ]
+            }
+          }
+        ],
+        "personalityTraits": [
+          "Ideas & ideation",
+          "Analytical thinking",
+          "Planning & structure"
+        ],
+        "learningStyle": "Idea-driven learner",
+        "strengths": [
+          "Ideas & ideation",
+          "Analytical thinking",
+          "Planning & structure"
+        ],
+        "weaknesses": [
+          "Creativity",
+          "Experimentation",
+          "Technical systems"
+        ],
+        "analysisMeta": {
+          "skipped": {
+            "phase2": false,
+            "phase3": false
+          },
+          "totalCareers": 51
+        }
+      }
+    }
+  },
+  {
+    "id": "career_test_acct_ccfbbca37d769_19d2451e7c8",
+    "userId": "acct_ccfbbca37d769_19d2451e7c8",
+    "updatedAt": "2026-03-25T09:27:35.954Z",
+    "createdAt": "2026-03-25T09:27:35.954Z",
+    "testRun": {
+      "id": "career_run_b99781145568a_19d24522311",
+      "userId": "acct_ccfbbca37d769_19d2451e7c8",
+      "createdAt": "2026-03-25T09:27:35.953Z",
+      "updatedAt": "2026-03-25T09:27:35.953Z",
+      "responses": {
+        "phase1ImageSelections": [
+          "construction",
+          "engineering",
+          "research",
+          "design",
+          "engineering",
+          "agriculture",
+          "general"
+        ],
+        "phase2Responses": [
+          {
+            "questionId": "q_risk",
+            "selectedOptionId": "explore",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "experiments": 3,
+              "ideas": 2,
+              "creativity": 2
+            }
+          },
+          {
+            "questionId": "q_story",
+            "selectedOptionId": "writing",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "ideas": 2,
+              "creativity": 2,
+              "analysis": 2
+            }
+          },
+          {
+            "questionId": "q_free_time",
+            "selectedOptionId": "people_service",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "people": 3,
+              "service": 3,
+              "empathy": 2
+            }
+          },
+          {
+            "questionId": "q_learning",
+            "selectedOptionId": "practice",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "experiments": 3,
+              "machines": 1,
+              "analysis": 1
+            }
+          },
+          {
+            "questionId": "q_quality",
+            "selectedOptionId": "accuracy",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "analysis": 3,
+              "structure": 3
+            }
+          },
+          {
+            "questionId": "q_collab",
+            "selectedOptionId": "team",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "people": 3,
+              "leadership": 2,
+              "service": 1
+            }
+          },
+          {
+            "questionId": "q_problem_create",
+            "selectedOptionId": "solve",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "analysis": 3,
+              "experiments": 1,
+              "structure": 2
+            }
+          }
+        ],
+        "phase3Responses": [
+          {
+            "scenarioId": "sc_problem",
+            "traitsHint": {
+              "analysis": 2,
+              "structure": 2,
+              "experiments": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_learning",
+            "traitsHint": {
+              "structure": 2,
+              "analysis": 2,
+              "people": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_collision",
+            "traitsHint": {
+              "experiments": 2,
+              "creativity": 2,
+              "analysis": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_uncertainty",
+            "traitsHint": {
+              "analysis": 2,
+              "leadership": 1,
+              "structure": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_collab",
+            "traitsHint": {
+              "people": 2,
+              "leadership": 1,
+              "service": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          }
+        ],
+        "skipped": {}
+      },
+      "analysis": {
+        "interestDistribution": {
+          "labels": [
+            "construction",
+            "engineering",
+            "research",
+            "design",
+            "agriculture",
+            "general"
+          ],
+          "values": [
+            16.666666666666668,
+            16.666666666666668,
+            16.666666666666668,
+            16.666666666666668,
+            16.666666666666668,
+            16.666666666666668
+          ]
+        },
+        "subjectStreamSuggestion": "Science",
+        "ranked": [
+          {
+            "careerId": "environmental_scientist",
+            "careerName": "Environmental Scientist",
+            "subjectStream": "Science",
+            "matchPercent": 58,
+            "confidence": 58,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "research",
+                "engineering"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "marine_biologist",
+            "careerName": "Marine Biologist",
+            "subjectStream": "Science",
+            "matchPercent": 57,
+            "confidence": 57,
+            "whyMatches": {
+              "matchedTags": [
+                "research",
+                "agriculture"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "biostatistician",
+            "careerName": "Biostatistician",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 55,
+            "confidence": 55,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "research",
+                "engineering"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "environmental_chemist",
+            "careerName": "Environmental Chemist",
+            "subjectStream": "Science",
+            "matchPercent": 55,
+            "confidence": 55,
+            "whyMatches": {
+              "matchedTags": [
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "mechanical_engineer",
+            "careerName": "Mechanical Engineer",
+            "subjectStream": "Science",
+            "matchPercent": 54,
+            "confidence": 54,
+            "whyMatches": {
+              "matchedTags": [
+                "construction",
+                "engineering",
+                "engineering"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          }
+        ],
+        "personalityTraits": [
+          "Analytical thinking",
+          "Experimentation",
+          "Planning & structure"
+        ],
+        "learningStyle": "Analytical thinker",
+        "strengths": [
+          "Analytical thinking",
+          "Experimentation",
+          "Planning & structure"
+        ],
+        "weaknesses": [
+          "Empathy & understanding",
+          "Leadership & coordination",
+          "Service mindset"
+        ],
+        "analysisMeta": {
+          "skipped": {
+            "phase2": false,
+            "phase3": false
+          },
+          "totalCareers": 51
+        }
+      }
+    }
+  },
+  {
+    "id": "career_test_acct_751df49cef337_19d2452bb5b",
+    "userId": "acct_751df49cef337_19d2452bb5b",
+    "updatedAt": "2026-03-25T09:28:30.389Z",
+    "createdAt": "2026-03-25T09:28:30.389Z",
+    "testRun": {
+      "id": "career_run_ead58b34ee201_19d2452f7b4",
+      "userId": "acct_751df49cef337_19d2452bb5b",
+      "createdAt": "2026-03-25T09:28:30.388Z",
+      "updatedAt": "2026-03-25T09:28:30.388Z",
+      "responses": {
+        "phase1ImageSelections": [
+          "agriculture",
+          "media",
+          "design",
+          "agriculture",
+          "research",
+          "construction",
+          "media"
+        ],
+        "phase2Responses": [
+          {
+            "questionId": "q_quality",
+            "selectedOptionId": "accuracy",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "analysis": 3,
+              "structure": 3
+            }
+          },
+          {
+            "questionId": "q_problem_create",
+            "selectedOptionId": "solve",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "analysis": 3,
+              "experiments": 1,
+              "structure": 2
+            }
+          },
+          {
+            "questionId": "q_risk",
+            "selectedOptionId": "explore",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "experiments": 3,
+              "ideas": 2,
+              "creativity": 2
+            }
+          },
+          {
+            "questionId": "q_learning",
+            "selectedOptionId": "practice",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "experiments": 3,
+              "machines": 1,
+              "analysis": 1
+            }
+          },
+          {
+            "questionId": "q_collab",
+            "selectedOptionId": "team",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "people": 3,
+              "leadership": 2,
+              "service": 1
+            }
+          },
+          {
+            "questionId": "q_work_style",
+            "selectedOptionId": "people",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "people": 3
+            }
+          },
+          {
+            "questionId": "q_story",
+            "selectedOptionId": "writing",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "ideas": 2,
+              "creativity": 2,
+              "analysis": 2
+            }
+          }
+        ],
+        "phase3Responses": [
+          {
+            "scenarioId": "sc_problem",
+            "traitsHint": {
+              "analysis": 2,
+              "structure": 2,
+              "experiments": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_learning",
+            "traitsHint": {
+              "structure": 2,
+              "analysis": 2,
+              "people": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_collision",
+            "traitsHint": {
+              "experiments": 2,
+              "creativity": 2,
+              "analysis": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_uncertainty",
+            "traitsHint": {
+              "analysis": 2,
+              "leadership": 1,
+              "structure": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_collab",
+            "traitsHint": {
+              "people": 2,
+              "leadership": 1,
+              "service": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          }
+        ],
+        "skipped": {}
+      },
+      "analysis": {
+        "interestDistribution": {
+          "labels": [
+            "agriculture",
+            "media",
+            "design",
+            "research",
+            "construction"
+          ],
+          "values": [
+            20,
+            20,
+            20,
+            20,
+            20
+          ]
+        },
+        "subjectStreamSuggestion": "Science",
+        "ranked": [
+          {
+            "careerId": "marine_biologist",
+            "careerName": "Marine Biologist",
+            "subjectStream": "Science",
+            "matchPercent": 59,
+            "confidence": 59,
+            "whyMatches": {
+              "matchedTags": [
+                "agriculture",
+                "agriculture",
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "environmental_chemist",
+            "careerName": "Environmental Chemist",
+            "subjectStream": "Science",
+            "matchPercent": 56,
+            "confidence": 56,
+            "whyMatches": {
+              "matchedTags": [
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "scientist",
+            "careerName": "Scientist (Generalist)",
+            "subjectStream": "Science",
+            "matchPercent": 54,
+            "confidence": 54,
+            "whyMatches": {
+              "matchedTags": [
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "forensic_scientist",
+            "careerName": "Forensic Scientist",
+            "subjectStream": "Science",
+            "matchPercent": 52,
+            "confidence": 52,
+            "whyMatches": {
+              "matchedTags": [
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "environmental_scientist",
+            "careerName": "Environmental Scientist",
+            "subjectStream": "Science",
+            "matchPercent": 51,
+            "confidence": 51,
+            "whyMatches": {
+              "matchedTags": [
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          }
+        ],
+        "personalityTraits": [
+          "Analytical thinking",
+          "Experimentation",
+          "Planning & structure"
+        ],
+        "learningStyle": "Analytical thinker",
+        "strengths": [
+          "Analytical thinking",
+          "Experimentation",
+          "Planning & structure"
+        ],
+        "weaknesses": [
+          "Service mindset",
+          "Leadership & coordination",
+          "Creativity"
+        ],
+        "analysisMeta": {
+          "skipped": {
+            "phase2": false,
+            "phase3": false
+          },
+          "totalCareers": 51
+        }
+      }
+    }
+  },
+  {
+    "id": "career_test_acct_b2313eb66a08a_19d2575d153",
+    "userId": "acct_b2313eb66a08a_19d2575d153",
+    "updatedAt": "2026-03-25T14:46:11.996Z",
+    "createdAt": "2026-03-25T14:46:11.996Z",
+    "testRun": {
+      "id": "career_run_6c72d28a3e832_19d2575d319",
+      "userId": "acct_b2313eb66a08a_19d2575d153",
+      "createdAt": "2026-03-25T14:46:11.993Z",
+      "updatedAt": "2026-03-25T14:46:11.993Z",
+      "responses": {
+        "phase1ImageSelections": [
+          "engineering",
+          "design",
+          "business",
+          "healthcare",
+          "research",
+          "media",
+          "general"
+        ],
+        "phase2Responses": [
+          {
+            "questionId": "q_free_time",
+            "selectedOptionId": "machines_build",
+            "freeText": "I enjoy building and fixing things. I like structured thinking and learning from data.",
+            "selectedOptionTraits": {
+              "machines": 3,
+              "analysis": 2,
+              "structure": 1
+            }
+          },
+          {
+            "questionId": "q_work_style",
+            "selectedOptionId": "ideas",
+            "freeText": "I want to create and write ideas. I also enjoy sharing what I learn.",
+            "selectedOptionTraits": {
+              "ideas": 3,
+              "creativity": 3
+            }
+          },
+          {
+            "questionId": "q_problem_create",
+            "selectedOptionId": "both",
+            "freeText": "I combine analyzing with experimenting and improving as I go.",
+            "selectedOptionTraits": {
+              "analysis": 2,
+              "ideas": 2,
+              "experiments": 2,
+              "structure": 1
+            }
+          }
+        ],
+        "phase3Responses": [
+          {
+            "scenarioId": "sc_problem",
+            "traitsHint": {
+              "analysis": 2,
+              "structure": 2,
+              "experiments": 1
+            },
+            "text": "I would break the problem into smaller pieces, write hypotheses, and create a plan with clear checkpoints. Then I would prototype a solution and validate it with evidence, iterating based on what I learn."
+          }
+        ],
+        "skipped": {
+          "phase2": false,
+          "phase3": false
+        }
+      },
+      "analysis": {
+        "interestDistribution": {
+          "labels": [
+            "engineering",
+            "design",
+            "business",
+            "healthcare",
+            "research",
+            "media",
+            "general"
+          ],
+          "values": [
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286
+          ]
+        },
+        "subjectStreamSuggestion": "ComputerScience",
+        "ranked": [
+          {
+            "careerId": "data_scientist",
+            "careerName": "Data Scientist",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 52,
+            "confidence": 52,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "ideas",
+                "machines"
+              ]
+            }
+          },
+          {
+            "careerId": "biostatistician",
+            "careerName": "Biostatistician",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 47,
+            "confidence": 47,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "structure",
+                "machines"
+              ]
+            }
+          },
+          {
+            "careerId": "biomedical_engineer",
+            "careerName": "Biomedical Engineer",
+            "subjectStream": "Science",
+            "matchPercent": 46,
+            "confidence": 46,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "healthcare"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "machines",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "robotics_engineer",
+            "careerName": "Robotics Engineer",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 45,
+            "confidence": 45,
+            "whyMatches": {
+              "matchedTags": [
+                "engineering",
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "machines",
+                "experiments"
+              ]
+            }
+          },
+          {
+            "careerId": "scientist",
+            "careerName": "Scientist (Generalist)",
+            "subjectStream": "Science",
+            "matchPercent": 45,
+            "confidence": 45,
+            "whyMatches": {
+              "matchedTags": [
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "ideas",
+                "experiments"
+              ]
+            }
+          }
+        ],
+        "personalityTraits": [
+          "Ideas & ideation",
+          "Analytical thinking",
+          "Planning & structure"
+        ],
+        "learningStyle": "Idea-driven learner",
+        "strengths": [
+          "Ideas & ideation",
+          "Analytical thinking",
+          "Planning & structure"
+        ],
+        "weaknesses": [
+          "Creativity",
+          "Experimentation",
+          "Technical systems"
+        ],
+        "analysisMeta": {
+          "skipped": {
+            "phase2": false,
+            "phase3": false
+          },
+          "totalCareers": 51
+        }
+      }
+    }
+  },
+  {
+    "id": "career_test_acct_05c8e0c305e5c_19d257b0c4e",
+    "userId": "acct_05c8e0c305e5c_19d257b0c4e",
+    "updatedAt": "2026-03-25T14:52:10.834Z",
+    "createdAt": "2026-03-25T14:52:10.834Z",
+    "testRun": {
+      "id": "career_run_0f3f79de3be25_19d257b4ccd",
+      "userId": "acct_05c8e0c305e5c_19d257b0c4e",
+      "createdAt": "2026-03-25T14:52:10.829Z",
+      "updatedAt": "2026-03-25T14:52:10.829Z",
+      "responses": {
+        "phase1ImageSelections": [
+          "healthcare",
+          "research",
+          "construction",
+          "general",
+          "business",
+          "media",
+          "agriculture"
+        ],
+        "phase2Responses": [
+          {
+            "questionId": "q_problem_create",
+            "selectedOptionId": "solve",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "analysis": 3,
+              "experiments": 1,
+              "structure": 2
+            }
+          },
+          {
+            "questionId": "q_quality",
+            "selectedOptionId": "accuracy",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "analysis": 3,
+              "structure": 3
+            }
+          },
+          {
+            "questionId": "q_story",
+            "selectedOptionId": "writing",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "ideas": 2,
+              "creativity": 2,
+              "analysis": 2
+            }
+          },
+          {
+            "questionId": "q_free_time",
+            "selectedOptionId": "people_service",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "people": 3,
+              "service": 3,
+              "empathy": 2
+            }
+          },
+          {
+            "questionId": "q_collab",
+            "selectedOptionId": "team",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "people": 3,
+              "leadership": 2,
+              "service": 1
+            }
+          },
+          {
+            "questionId": "q_learning",
+            "selectedOptionId": "practice",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "experiments": 3,
+              "machines": 1,
+              "analysis": 1
+            }
+          },
+          {
+            "questionId": "q_work_style",
+            "selectedOptionId": "people",
+            "freeText": "I like building and improving through practice. I also enjoy sharing what I learn and asking for feedback.",
+            "selectedOptionTraits": {
+              "people": 3
+            }
+          }
+        ],
+        "phase3Responses": [
+          {
+            "scenarioId": "sc_learning",
+            "traitsHint": {
+              "structure": 2,
+              "analysis": 2,
+              "people": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_problem",
+            "traitsHint": {
+              "analysis": 2,
+              "structure": 2,
+              "experiments": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_uncertainty",
+            "traitsHint": {
+              "analysis": 2,
+              "leadership": 1,
+              "structure": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_collab",
+            "traitsHint": {
+              "people": 2,
+              "leadership": 1,
+              "service": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          },
+          {
+            "scenarioId": "sc_collision",
+            "traitsHint": {
+              "experiments": 2,
+              "creativity": 2,
+              "analysis": 1
+            },
+            "text": "I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection. I will analyze the situation, plan steps in a clear order, and test ideas with small experiments. I will look for evidence, adjust based on what I learn, and keep improving the approach with reflection."
+          }
+        ],
+        "skipped": {}
+      },
+      "analysis": {
+        "interestDistribution": {
+          "labels": [
+            "healthcare",
+            "research",
+            "construction",
+            "general",
+            "business",
+            "media",
+            "agriculture"
+          ],
+          "values": [
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286,
+            14.285714285714286
+          ]
+        },
+        "subjectStreamSuggestion": "Science",
+        "ranked": [
+          {
+            "careerId": "forensic_scientist",
+            "careerName": "Forensic Scientist",
+            "subjectStream": "Science",
+            "matchPercent": 55,
+            "confidence": 55,
+            "whyMatches": {
+              "matchedTags": [
+                "healthcare",
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "psychometrician",
+            "careerName": "Psychometrician",
+            "subjectStream": "ComputerScience",
+            "matchPercent": 54,
+            "confidence": 54,
+            "whyMatches": {
+              "matchedTags": [
+                "healthcare",
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "marine_biologist",
+            "careerName": "Marine Biologist",
+            "subjectStream": "Science",
+            "matchPercent": 53,
+            "confidence": 53,
+            "whyMatches": {
+              "matchedTags": [
+                "research",
+                "agriculture"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "environmental_chemist",
+            "careerName": "Environmental Chemist",
+            "subjectStream": "Science",
+            "matchPercent": 52,
+            "confidence": 52,
+            "whyMatches": {
+              "matchedTags": [
+                "research"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          },
+          {
+            "careerId": "agro_processor",
+            "careerName": "Agri-Processor (Food/Agri Processing)",
+            "subjectStream": "Science",
+            "matchPercent": 52,
+            "confidence": 52,
+            "whyMatches": {
+              "matchedTags": [
+                "healthcare",
+                "agriculture"
+              ],
+              "matchedTraits": [
+                "analysis",
+                "experiments",
+                "structure"
+              ]
+            }
+          }
+        ],
+        "personalityTraits": [
+          "Analytical thinking",
+          "Experimentation",
+          "Planning & structure"
+        ],
+        "learningStyle": "Analytical thinker",
+        "strengths": [
+          "Analytical thinking",
+          "Experimentation",
+          "Planning & structure"
+        ],
+        "weaknesses": [
+          "Empathy & understanding",
+          "Leadership & coordination",
+          "Creativity"
+        ],
+        "analysisMeta": {
+          "skipped": {
+            "phase2": false,
+            "phase3": false
+          },
+          "totalCareers": 51
+        }
+      }
+    }
+  }
+]

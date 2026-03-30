@@ -67,6 +67,11 @@ async function main() {
   await runAndWait("npm", ["install"], { cwd: serverDir });
   await runAndWait("npm", ["install"], { cwd: clientDir });
 
+  // Ensure real career images exist for Phase 1 rendering.
+  // Copies from `<repo>/../Career images` (or CAREER_IMAGES_DIR) into `client/public/career-images`
+  // and regenerates `client/src/generated/careerImagesManifest.json`.
+  await runAndWait("npm", ["run", "sync:career-images"], { cwd: root });
+
   const apiPort = await findOpenPort(4000);
   const webPort = await findOpenPort(5300);
 

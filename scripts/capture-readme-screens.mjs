@@ -8,7 +8,7 @@ async function run() {
 
   await page.goto(BASE_URL, { waitUntil: "domcontentloaded", timeout: 30000 });
   await page.waitForTimeout(2500);
-  await page.screenshot({ path: "docs/screenshots/01-onboarding.png", fullPage: true });
+  await page.screenshot({ path: "docs/screenshots/01-loading-onboarding.png", fullPage: true });
 
   await page.getByRole("button", { name: "Continue" }).click();
   await page.getByRole("button", { name: "Class 11" }).click();
@@ -24,9 +24,17 @@ async function run() {
   await page.waitForTimeout(2200);
   await page.screenshot({ path: "docs/screenshots/02-dashboard-today.png", fullPage: true });
 
+  await page.getByRole("button", { name: "Weekly Plan" }).click();
+  await page.waitForTimeout(500);
+  await page.screenshot({ path: "docs/screenshots/03-weekly-plan.png", fullPage: true });
+
   await page.getByRole("button", { name: "Roadmap" }).click();
   await page.waitForTimeout(500);
-  await page.screenshot({ path: "docs/screenshots/03-roadmap.png", fullPage: true });
+  await page.screenshot({ path: "docs/screenshots/04-roadmap.png", fullPage: true });
+
+  await page.getByRole("button", { name: "Progress" }).click();
+  await page.waitForTimeout(500);
+  await page.screenshot({ path: "docs/screenshots/05-progress.png", fullPage: true });
 
   await browser.close();
   // eslint-disable-next-line no-console

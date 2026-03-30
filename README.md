@@ -12,19 +12,32 @@ This version is designed for a global audience (students, mentors, and schools w
 - Progress tracking with completion history and adaptive recommendations
 - End-to-end flow validated with API smoke test + Playwright UI test
 
-## Screenshots
+## Product Walkthrough (End-to-End Flow)
 
-### 1) Onboarding Flow
+### Step 1 - Guided onboarding starts
+Users begin with a quick setup to define class, interests, goals, and available study time.
 
-![Onboarding flow](https://github.com/Prince2545/student-guidance-system/blob/main/docs/screenshots/01-onboarding.png?raw=1)
+![Step 1 onboarding](./docs/screenshots/01-loading-onboarding.png)
 
-### 2) Personalized Dashboard (Today Plan)
+### Step 2 - Personalized Today dashboard
+After onboarding, the app generates a daily task plan with completion tracking and effort insights.
 
-![Today plan dashboard](https://github.com/Prince2545/student-guidance-system/blob/main/docs/screenshots/02-dashboard-today.png?raw=1)
+![Step 2 today dashboard](./docs/screenshots/02-dashboard-today.png)
 
-### 3) Roadmap View
+### Step 3 - Weekly plan view
+Students can switch to a weekly schedule view for balanced distribution across days.
 
-![Roadmap view](https://github.com/Prince2545/student-guidance-system/blob/main/docs/screenshots/03-roadmap.png?raw=1)
+![Step 3 weekly plan](./docs/screenshots/03-weekly-plan.png)
+
+### Step 4 - Roadmap planning
+Roadmap shows 1-week, 1-month, and 3-month progression milestones.
+
+![Step 4 roadmap](./docs/screenshots/04-roadmap.png)
+
+### Step 5 - Progress analytics
+Progress tab provides completion metrics, trend signals, and learning consistency context.
+
+![Step 5 progress analytics](./docs/screenshots/05-progress.png)
 
 ## Who This Is For (Global Use)
 

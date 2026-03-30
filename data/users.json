@@ -108,5 +108,65 @@
       "streak": 0,
       "consistencyScore": 50
     }
+  },
+  {
+    "id": "user_19d1c199198",
+    "grade": 11,
+    "interests": [
+      "design"
+    ],
+    "goal": "job",
+    "availableTimePerDay": 90,
+    "preferredDays": 6,
+    "behaviorMetrics": {
+      "completionRate": 0.5,
+      "streak": 0,
+      "consistencyScore": 50
+    }
+  },
+  {
+    "id": "user_19d1c1c1f47",
+    "grade": 11,
+    "interests": [
+      "design"
+    ],
+    "goal": "job",
+    "availableTimePerDay": 90,
+    "preferredDays": 6,
+    "behaviorMetrics": {
+      "completionRate": 0.5,
+      "streak": 0,
+      "consistencyScore": 50
+    }
+  },
+  {
+    "id": "user_19d1c1c91ba",
+    "grade": 11,
+    "interests": [
+      "design"
+    ],
+    "goal": "job",
+    "availableTimePerDay": 90,
+    "preferredDays": 6,
+    "behaviorMetrics": {
+      "completionRate": 0.5,
+      "streak": 0,
+      "consistencyScore": 50
+    }
+  },
+  {
+    "id": "user_19d1c1d86dd",
+    "grade": 11,
+    "interests": [
+      "design"
+    ],
+    "goal": "job",
+    "availableTimePerDay": 90,
+    "preferredDays": 6,
+    "behaviorMetrics": {
+      "completionRate": 0.5,
+      "streak": 0,
+      "consistencyScore": 50
+    }
   }
 ]

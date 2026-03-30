@@ -115,5 +115,305 @@
         "completedTaskIds": []
       }
     ]
+  },
+  {
+    "id": "progress_4969973f0dc62_19d1c199abf",
+    "userId": "user_19d1c199198",
+    "behaviorMetrics": {
+      "completionRate": 0.5,
+      "streak": 0,
+      "consistencyScore": 50
+    },
+    "history": []
+  },
+  {
+    "id": "progress_068ba4e3f9bb3_19d1c1c280b",
+    "userId": "user_19d1c1c1f47",
+    "behaviorMetrics": {
+      "completionRate": 0.5,
+      "streak": 0,
+      "consistencyScore": 50
+    },
+    "history": []
+  },
+  {
+    "id": "progress_1dd876dd4506_19d1c1c9912",
+    "userId": "user_19d1c1c91ba",
+    "behaviorMetrics": {
+      "completionRate": 0.5,
+      "streak": 0,
+      "consistencyScore": 50
+    },
+    "history": []
+  },
+  {
+    "id": "progress_9bdbc68dd0535_19d1c1d8de6",
+    "userId": "user_19d1c1d86dd",
+    "behaviorMetrics": {
+      "completionRate": 0.5,
+      "streak": 0,
+      "consistencyScore": 50
+    },
+    "history": []
+  },
+  {
+    "id": "progress_92f15013e311a_19d23a644a2",
+    "userId": "acct_f50f0ba808f87_19d23a64420",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-25",
+        "completedTaskIds": [
+          "task_a28a008f6a6e3_19d23a64475"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_df3bd98eba5fb_19d23d5c14c",
+    "userId": "acct_c4e728ef55fc2_19d23d59de2",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-25",
+        "completedTaskIds": [
+          "task_f75d9bca8400f_19d23d5b69c"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_04a9cfe86f1da_19d23d6c107",
+    "userId": "acct_ab37ec26b341b_19d23d6b28f",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-25",
+        "completedTaskIds": [
+          "task_2012d8f5caf79_19d23d6bc82"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_d5c10d99bbd12_19d23dbd0be",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-25",
+        "completedTaskIds": [
+          "task_d9e346e68e858_19d258bfbb1"
+        ]
+      },
+      {
+        "date": "2026-03-26",
+        "completedTaskIds": [
+          "task_5bff10c51be05_19d23dba569",
+          "task_932c624b996b7_19d23ddec23",
+          "task_9a7e64d613b0b_19d24358bcf",
+          "task_16ec3a4741949_19d243d4819",
+          "task_d9e346e68e858_19d258bfbb1",
+          "task_92b0597266f05_19d296a34c2",
+          "task_4b16aa5827011_19d299d9534",
+          "task_7b73184979cc6_19d29a44973",
+          "task_f27bbd28bf5ab_19d23dba569",
+          "task_2929a9b24865b_19d23ddec24",
+          "task_42e39487357dc_19d243d4819",
+          "task_f251be24c3622_19d258bfbb1",
+          "task_4ab3ce97d4594_19d296ac0e4",
+          "task_093d42b286a35_19d2ac3fa99",
+          "task_8721468612f1c_19d28b14f1b",
+          "task_707675563812a_19d28b14f1a",
+          "task_b6c01d612d5d_19d2af53987"
+        ]
+      },
+      {
+        "date": "2026-03-28",
+        "completedTaskIds": [
+          "task_7c147b21ca0e7_19d3393b33b"
+        ]
+      },
+      {
+        "date": "2026-03-30",
+        "completedTaskIds": [
+          "task_9a7e64d613b0b_19d24358bcf",
+          "task_598f782940881_19d3e16db29",
+          "task_b167b45b2efe8_19d3e31413d"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_05811371e82ad_19d2425b5d0",
+    "userId": "acct_5c9f5817963f7_19d2425b4b2",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-25",
+        "completedTaskIds": [
+          "task_44edec69e7bb1_19d2425b515",
+          "task_9ee2fb7b77757_19d2425b516"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_487cd92d5aedc_19d242a5f85",
+    "userId": "acct_7537089a94355_19d242a1313",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-25",
+        "completedTaskIds": [
+          "task_ef9fabfc7b65a_19d242a53a8"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_7c212b1e77d36_19d242cf8a1",
+    "userId": "acct_2f9a10b03faff_19d242cad2d",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-25",
+        "completedTaskIds": [
+          "task_906e2fd2c747d_19d242ced75"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_ea3af4a22fbd_19d242ed078",
+    "userId": "acct_c74b95c0a467a_19d242e877b",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-25",
+        "completedTaskIds": [
+          "task_a323e6cc969eb_19d242ec51d"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_32281ea774ac6_19d24519a6a",
+    "userId": "acct_6cb604061a445_19d24519911",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-25",
+        "completedTaskIds": [
+          "task_89a98df3b7fc1_19d24519977",
+          "task_95a76348daf1c_19d24519978"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_8af931d58d47c_19d2452308b",
+    "userId": "acct_ccfbbca37d769_19d2451e7c8",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-25",
+        "completedTaskIds": [
+          "task_cb6fef1b7dba9_19d2452260b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_c1e03997ff919_19d2453052d",
+    "userId": "acct_751df49cef337_19d2452bb5b",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-25",
+        "completedTaskIds": [
+          "task_a3f2b499303fa_19d2452fab6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_553f264ed21ca_19d2575d65e",
+    "userId": "acct_b2313eb66a08a_19d2575d153",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-25",
+        "completedTaskIds": [
+          "task_c06669d514e61_19d2575d342",
+          "task_e6c078e42891c_19d2575d344"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress_937768825ff68_19d257b5af3",
+    "userId": "acct_05c8e0c305e5c_19d257b0c4e",
+    "behaviorMetrics": {
+      "completionRate": 1,
+      "streak": 1,
+      "consistencyScore": 60
+    },
+    "history": [
+      {
+        "date": "2026-03-25",
+        "completedTaskIds": [
+          "task_5a945d6082939_19d257b5044"
+        ]
+      }
+    ]
   }
 ]

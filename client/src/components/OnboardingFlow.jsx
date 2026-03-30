@@ -7,12 +7,13 @@ const GOALS = ["college", "job", "entrepreneurship", "explore"];
 export default function OnboardingFlow() {
   const setProfile = useGuidanceStore((s) => s.setProfile);
   const completeOnboarding = useGuidanceStore((s) => s.completeOnboarding);
+  const authUser = useGuidanceStore((s) => s.authUser);
   const loading = useGuidanceStore((s) => s.loading);
   const error = useGuidanceStore((s) => s.error);
 
   const [step, setStep] = useState(1);
   const [draft, setDraft] = useState({
-    id: `user_${Date.now().toString(16)}`,
+    id: authUser?.id || `user_${Date.now().toString(16)}`,
     grade: 11,
     interests: ["coding"],
     goal: "explore",

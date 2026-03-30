@@ -1,6 +1,7 @@
 import { createApp } from "./app.js";
+import { config } from "./config.js";
 
-const PORT = Number(process.env.PORT || 4000);
+const PORT = config.port;
 const app = createApp();
 
 app.listen(PORT, () => {

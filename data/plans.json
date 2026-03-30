@@ -178,5 +178,1373 @@
       "task_skill_coding_js": false,
       "task_habits_deepwork": false
     }
+  },
+  {
+    "id": "plan_3e1ed5f39a743_19d1c199ac1",
+    "userId": "user_19d1c199198",
+    "dateRange": {
+      "start": "2026-03-23",
+      "end": "2026-03-23"
+    },
+    "tasks": [
+      "task_skill_design_ui",
+      "task_habits_deepwork",
+      "task_habits_plan"
+    ],
+    "completionStatus": {
+      "task_skill_design_ui": false,
+      "task_habits_deepwork": false,
+      "task_habits_plan": false
+    }
+  },
+  {
+    "id": "plan_75f1689ac80b8_19d1c1c2814",
+    "userId": "user_19d1c1c1f47",
+    "dateRange": {
+      "start": "2026-03-23",
+      "end": "2026-03-23"
+    },
+    "tasks": [
+      "task_skill_design_ui",
+      "task_habits_deepwork",
+      "task_habits_plan"
+    ],
+    "completionStatus": {
+      "task_skill_design_ui": false,
+      "task_habits_deepwork": false,
+      "task_habits_plan": false
+    }
+  },
+  {
+    "id": "plan_c0ebf75185ba_19d1c1c9914",
+    "userId": "user_19d1c1c91ba",
+    "dateRange": {
+      "start": "2026-03-23",
+      "end": "2026-03-23"
+    },
+    "tasks": [
+      "task_skill_design_ui",
+      "task_habits_deepwork",
+      "task_habits_plan"
+    ],
+    "completionStatus": {
+      "task_skill_design_ui": false,
+      "task_habits_deepwork": false,
+      "task_habits_plan": false
+    }
+  },
+  {
+    "id": "plan_018588b56b29a_19d1c1d8de9",
+    "userId": "user_19d1c1d86dd",
+    "dateRange": {
+      "start": "2026-03-23",
+      "end": "2026-03-23"
+    },
+    "tasks": [
+      "task_skill_design_ui",
+      "task_habits_deepwork",
+      "task_habits_plan"
+    ],
+    "completionStatus": {
+      "task_skill_design_ui": false,
+      "task_habits_deepwork": false,
+      "task_habits_plan": false
+    }
+  },
+  {
+    "id": "plan_56b90b7439b24_19d2391ac06",
+    "userId": "acct_eaf07e99be13b_19d2391ab7b",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-03-25"
+    },
+    "tasks": [
+      "task_3bd5570efa3b7_19d2391abe7",
+      "task_1fc63b94c1bdd_19d2391abe7",
+      "task_f3639faee1c27_19d2391abe7"
+    ],
+    "completionStatus": {
+      "task_3bd5570efa3b7_19d2391abe7": false,
+      "task_1fc63b94c1bdd_19d2391abe7": false,
+      "task_f3639faee1c27_19d2391abe7": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "system_analyst",
+      "subjectStream": "Commerce",
+      "adaptive": {
+        "targetDifficulty": 2
+      }
+    }
+  },
+  {
+    "id": "plan_3154f91febd1b_19d23a64492",
+    "userId": "acct_f50f0ba808f87_19d23a64420",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-03-25"
+    },
+    "tasks": [
+      "task_f9140b3f1aaa7_19d23a64475",
+      "task_1c2b4e32705d3_19d23a64475",
+      "task_a28a008f6a6e3_19d23a64475"
+    ],
+    "completionStatus": {
+      "task_f9140b3f1aaa7_19d23a64475": false,
+      "task_1c2b4e32705d3_19d23a64475": false,
+      "task_a28a008f6a6e3_19d23a64475": true
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "system_analyst",
+      "subjectStream": "Commerce",
+      "adaptive": {
+        "targetDifficulty": 2
+      }
+    }
+  },
+  {
+    "id": "plan_cd22d267c6f5_19d23d5b6b9",
+    "userId": "acct_c4e728ef55fc2_19d23d59de2",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-03-25"
+    },
+    "tasks": [
+      "task_f75d9bca8400f_19d23d5b69c",
+      "task_fc5075960efcc_19d23d5b69c",
+      "task_0291a2133893e_19d23d5b69c"
+    ],
+    "completionStatus": {
+      "task_f75d9bca8400f_19d23d5b69c": true,
+      "task_fc5075960efcc_19d23d5b69c": false,
+      "task_0291a2133893e_19d23d5b69c": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "biomedical_engineer",
+      "subjectStream": "Science",
+      "adaptive": {
+        "targetDifficulty": 2
+      }
+    }
+  },
+  {
+    "id": "plan_13ccd4ecd4cb7_19d23d6bf2b",
+    "userId": "acct_ab37ec26b341b_19d23d6b28f",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-03-25"
+    },
+    "tasks": [
+      "task_1f43d52aacdcd_19d23d6bc82",
+      "task_45b45b798e215_19d23d6bc82",
+      "task_2012d8f5caf79_19d23d6bc82"
+    ],
+    "completionStatus": {
+      "task_1f43d52aacdcd_19d23d6bc82": false,
+      "task_45b45b798e215_19d23d6bc82": false,
+      "task_2012d8f5caf79_19d23d6bc82": true
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "system_analyst",
+      "subjectStream": "Commerce",
+      "adaptive": {
+        "targetDifficulty": 2
+      }
+    }
+  },
+  {
+    "id": "plan_2c6845fae98e8_19d23dba586",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-03-25"
+    },
+    "tasks": [
+      "task_5bff10c51be05_19d23dba569",
+      "task_f27bbd28bf5ab_19d23dba569",
+      "task_23675715c75c_19d23dba569"
+    ],
+    "completionStatus": {
+      "task_5bff10c51be05_19d23dba569": true,
+      "task_f27bbd28bf5ab_19d23dba569": true,
+      "task_23675715c75c_19d23dba569": true
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "data_scientist",
+      "subjectStream": "ComputerScience",
+      "adaptive": {
+        "targetDifficulty": 2
+      }
+    }
+  },
+  {
+    "id": "plan_a9ec9e87c935e_19d23ddec66",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-03-25"
+    },
+    "tasks": [
+      "task_932c624b996b7_19d23ddec23",
+      "task_2929a9b24865b_19d23ddec24",
+      "task_c321d8f2489c_19d23ddec24"
+    ],
+    "completionStatus": {
+      "task_932c624b996b7_19d23ddec23": true,
+      "task_2929a9b24865b_19d23ddec24": false,
+      "task_c321d8f2489c_19d23ddec24": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "architect",
+      "subjectStream": "ComputerScience",
+      "adaptive": {
+        "targetDifficulty": 4
+      }
+    }
+  },
+  {
+    "id": "plan_6b60244b245c9_19d2425b5b7",
+    "userId": "acct_5c9f5817963f7_19d2425b4b2",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-04-07"
+    },
+    "tasks": [
+      "task_44edec69e7bb1_19d2425b515",
+      "task_5fc2967e1ac87_19d2425b516",
+      "task_98347906361d2_19d2425b516",
+      "task_fd0bc075fa99a_19d2425b516",
+      "task_c238c54e0e9d3_19d2425b516",
+      "task_5aabe4cb31fcb_19d2425b516",
+      "task_1f1e970f1bf5a_19d2425b516",
+      "task_d73d412510207_19d2425b516",
+      "task_6a7af344b2829_19d2425b516",
+      "task_475a95f43af25_19d2425b516",
+      "task_7526d6b00d4d_19d2425b516",
+      "task_567f86c807b95_19d2425b516",
+      "task_9ee2fb7b77757_19d2425b516",
+      "task_d010d6311b9fd_19d2425b516"
+    ],
+    "completionStatus": {
+      "task_44edec69e7bb1_19d2425b515": true,
+      "task_5fc2967e1ac87_19d2425b516": false,
+      "task_98347906361d2_19d2425b516": false,
+      "task_fd0bc075fa99a_19d2425b516": false,
+      "task_c238c54e0e9d3_19d2425b516": false,
+      "task_5aabe4cb31fcb_19d2425b516": false,
+      "task_1f1e970f1bf5a_19d2425b516": false,
+      "task_d73d412510207_19d2425b516": false,
+      "task_6a7af344b2829_19d2425b516": false,
+      "task_475a95f43af25_19d2425b516": false,
+      "task_7526d6b00d4d_19d2425b516": false,
+      "task_567f86c807b95_19d2425b516": false,
+      "task_9ee2fb7b77757_19d2425b516": true,
+      "task_d010d6311b9fd_19d2425b516": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "data_scientist",
+      "subjectStream": "ComputerScience",
+      "adaptive": {
+        "targetDifficulty": 2
+      },
+      "sequence": {
+        "count": 14
+      }
+    }
+  },
+  {
+    "id": "plan_7180615c348ab_19d242a5582",
+    "userId": "acct_7537089a94355_19d242a1313",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-04-07"
+    },
+    "tasks": [
+      "task_ef9fabfc7b65a_19d242a53a8",
+      "task_8269034678c5c_19d242a53a9",
+      "task_4bc4764c65d05_19d242a53a9",
+      "task_e12266511eef3_19d242a53a9",
+      "task_7fba03aab88df_19d242a53a9",
+      "task_4a4271a9b4b6_19d242a53a9",
+      "task_120d004fead14_19d242a53a9",
+      "task_c1a53f33d4c5e_19d242a53a9",
+      "task_495b5d35e6175_19d242a53a9",
+      "task_ad637e4b3ab04_19d242a53aa",
+      "task_572dff662b5c5_19d242a53aa",
+      "task_f088b2158c9c1_19d242a53aa",
+      "task_7bfb0fb8bc224_19d242a53aa",
+      "task_a461445e2578a_19d242a53aa"
+    ],
+    "completionStatus": {
+      "task_ef9fabfc7b65a_19d242a53a8": true,
+      "task_8269034678c5c_19d242a53a9": false,
+      "task_4bc4764c65d05_19d242a53a9": false,
+      "task_e12266511eef3_19d242a53a9": false,
+      "task_7fba03aab88df_19d242a53a9": false,
+      "task_4a4271a9b4b6_19d242a53a9": false,
+      "task_120d004fead14_19d242a53a9": false,
+      "task_c1a53f33d4c5e_19d242a53a9": false,
+      "task_495b5d35e6175_19d242a53a9": false,
+      "task_ad637e4b3ab04_19d242a53aa": false,
+      "task_572dff662b5c5_19d242a53aa": false,
+      "task_f088b2158c9c1_19d242a53aa": false,
+      "task_7bfb0fb8bc224_19d242a53aa": false,
+      "task_a461445e2578a_19d242a53aa": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "forensic_scientist",
+      "subjectStream": "Science",
+      "adaptive": {
+        "targetDifficulty": 2
+      },
+      "sequence": {
+        "count": 14
+      }
+    }
+  },
+  {
+    "id": "plan_099135d8e0fc4_19d242ceeb6",
+    "userId": "acct_2f9a10b03faff_19d242cad2d",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-04-07"
+    },
+    "tasks": [
+      "task_906e2fd2c747d_19d242ced75",
+      "task_c5d1d080661a5_19d242ced75",
+      "task_64646e63b777b_19d242ced75",
+      "task_2ac41d16e3e66_19d242ced75",
+      "task_05739497a7817_19d242ced75",
+      "task_f68989b27c2fd_19d242ced75",
+      "task_1bee7bd0283e6_19d242ced75",
+      "task_b80b76aad9e4f_19d242ced75",
+      "task_f5a736ac84d41_19d242ced75",
+      "task_caa0630e180bc_19d242ced75",
+      "task_80f4ed7fe74ed_19d242ced75",
+      "task_152dcabef2c38_19d242ced75",
+      "task_e3c6d8ec3f6b8_19d242ced75",
+      "task_0627e1e19911f_19d242ced75"
+    ],
+    "completionStatus": {
+      "task_906e2fd2c747d_19d242ced75": true,
+      "task_c5d1d080661a5_19d242ced75": false,
+      "task_64646e63b777b_19d242ced75": false,
+      "task_2ac41d16e3e66_19d242ced75": false,
+      "task_05739497a7817_19d242ced75": false,
+      "task_f68989b27c2fd_19d242ced75": false,
+      "task_1bee7bd0283e6_19d242ced75": false,
+      "task_b80b76aad9e4f_19d242ced75": false,
+      "task_f5a736ac84d41_19d242ced75": false,
+      "task_caa0630e180bc_19d242ced75": false,
+      "task_80f4ed7fe74ed_19d242ced75": false,
+      "task_152dcabef2c38_19d242ced75": false,
+      "task_e3c6d8ec3f6b8_19d242ced75": false,
+      "task_0627e1e19911f_19d242ced75": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "agro_processor",
+      "subjectStream": "Science",
+      "adaptive": {
+        "targetDifficulty": 2
+      },
+      "sequence": {
+        "count": 14
+      }
+    }
+  },
+  {
+    "id": "plan_5323db276dadd_19d242ec68c",
+    "userId": "acct_c74b95c0a467a_19d242e877b",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-04-07"
+    },
+    "tasks": [
+      "task_a323e6cc969eb_19d242ec51d",
+      "task_0c5360bdfe721_19d242ec51d",
+      "task_2924790ca9518_19d242ec51d",
+      "task_c03c55ca96bd9_19d242ec51d",
+      "task_cd7fba48cfc46_19d242ec51d",
+      "task_439ae69db21f1_19d242ec51d",
+      "task_01abc71e9db95_19d242ec51d",
+      "task_94fc8dad9b1a6_19d242ec51d",
+      "task_298b0f79b81e8_19d242ec51d",
+      "task_f4eae6933a75e_19d242ec51d",
+      "task_31c9b7d950617_19d242ec51d",
+      "task_871bfa847192a_19d242ec51d",
+      "task_5f0e55d3b8878_19d242ec51d",
+      "task_37ed11dff1a52_19d242ec51d"
+    ],
+    "completionStatus": {
+      "task_a323e6cc969eb_19d242ec51d": true,
+      "task_0c5360bdfe721_19d242ec51d": false,
+      "task_2924790ca9518_19d242ec51d": false,
+      "task_c03c55ca96bd9_19d242ec51d": false,
+      "task_cd7fba48cfc46_19d242ec51d": false,
+      "task_439ae69db21f1_19d242ec51d": false,
+      "task_01abc71e9db95_19d242ec51d": false,
+      "task_94fc8dad9b1a6_19d242ec51d": false,
+      "task_298b0f79b81e8_19d242ec51d": false,
+      "task_f4eae6933a75e_19d242ec51d": false,
+      "task_31c9b7d950617_19d242ec51d": false,
+      "task_871bfa847192a_19d242ec51d": false,
+      "task_5f0e55d3b8878_19d242ec51d": false,
+      "task_37ed11dff1a52_19d242ec51d": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "forensic_scientist",
+      "subjectStream": "Science",
+      "adaptive": {
+        "targetDifficulty": 2
+      },
+      "sequence": {
+        "count": 14
+      }
+    }
+  },
+  {
+    "id": "plan_22d9fa32b900d_19d24358d2c",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-04-07"
+    },
+    "tasks": [
+      "task_9a7e64d613b0b_19d24358bcf",
+      "task_3fd1bd7dc553_19d24358bcf",
+      "task_599fd1f860b51_19d24358bcf",
+      "task_b9d4bbbf35c81_19d24358bcf",
+      "task_a86fa0904975b_19d24358bcf",
+      "task_8281cf2675b9f_19d24358bcf",
+      "task_8d5f9d4f63cf5_19d24358bd0",
+      "task_0cd934060ec34_19d24358bd0",
+      "task_2652ab4fa8858_19d24358bd0",
+      "task_90867d741beee_19d24358bd0",
+      "task_ba436a192fced_19d24358bd0",
+      "task_b1f3b7366d6a2_19d24358bd0",
+      "task_42e20a92a5a49_19d24358bd0",
+      "task_79676d14ed525_19d24358bd0"
+    ],
+    "completionStatus": {
+      "task_9a7e64d613b0b_19d24358bcf": false,
+      "task_3fd1bd7dc553_19d24358bcf": false,
+      "task_599fd1f860b51_19d24358bcf": false,
+      "task_b9d4bbbf35c81_19d24358bcf": false,
+      "task_a86fa0904975b_19d24358bcf": false,
+      "task_8281cf2675b9f_19d24358bcf": false,
+      "task_8d5f9d4f63cf5_19d24358bd0": false,
+      "task_0cd934060ec34_19d24358bd0": false,
+      "task_2652ab4fa8858_19d24358bd0": false,
+      "task_90867d741beee_19d24358bd0": false,
+      "task_ba436a192fced_19d24358bd0": false,
+      "task_b1f3b7366d6a2_19d24358bd0": false,
+      "task_42e20a92a5a49_19d24358bd0": false,
+      "task_79676d14ed525_19d24358bd0": false,
+      "task_23675715c75c_19d23dba569": false,
+      "task_5bff10c51be05_19d23dba569": false,
+      "task_f27bbd28bf5ab_19d23dba569": false,
+      "task_932c624b996b7_19d23ddec23": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "system_analyst",
+      "subjectStream": "Commerce",
+      "adaptive": {
+        "targetDifficulty": 4
+      },
+      "sequence": {
+        "count": 14
+      }
+    }
+  },
+  {
+    "id": "plan_739df395b0c6d_19d243d4910",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-04-07"
+    },
+    "tasks": [
+      "task_16ec3a4741949_19d243d4819",
+      "task_42e39487357dc_19d243d4819",
+      "task_c1a8b72b4e67f_19d243d4819",
+      "task_578c37a98eab2_19d243d4819",
+      "task_b0e80a4d99839_19d243d4819",
+      "task_138285e9cd972_19d243d4819",
+      "task_61e0018515bf2_19d243d4819",
+      "task_76993809f70a9_19d243d4819",
+      "task_54d6c4875fed5_19d243d4819",
+      "task_ca3b29d0e988d_19d243d4819",
+      "task_142331159d26_19d243d4819",
+      "task_14e9b595e384b_19d243d4819",
+      "task_86a85b0cc5bfd_19d243d4819",
+      "task_3fed975b58618_19d243d4819"
+    ],
+    "completionStatus": {
+      "task_16ec3a4741949_19d243d4819": false,
+      "task_42e39487357dc_19d243d4819": false,
+      "task_c1a8b72b4e67f_19d243d4819": false,
+      "task_578c37a98eab2_19d243d4819": false,
+      "task_b0e80a4d99839_19d243d4819": false,
+      "task_138285e9cd972_19d243d4819": false,
+      "task_61e0018515bf2_19d243d4819": false,
+      "task_76993809f70a9_19d243d4819": false,
+      "task_54d6c4875fed5_19d243d4819": false,
+      "task_ca3b29d0e988d_19d243d4819": false,
+      "task_142331159d26_19d243d4819": false,
+      "task_14e9b595e384b_19d243d4819": false,
+      "task_86a85b0cc5bfd_19d243d4819": false,
+      "task_3fed975b58618_19d243d4819": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "business_analyst",
+      "subjectStream": "Commerce",
+      "adaptive": {
+        "targetDifficulty": 2
+      },
+      "sequence": {
+        "count": 14
+      }
+    }
+  },
+  {
+    "id": "plan_ceff2f9071993_19d24519a53",
+    "userId": "acct_6cb604061a445_19d24519911",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-04-07"
+    },
+    "tasks": [
+      "task_89a98df3b7fc1_19d24519977",
+      "task_557a9d611178e_19d24519977",
+      "task_8ad8d4ac17548_19d24519977",
+      "task_47506531e4861_19d24519977",
+      "task_95b6a0b07ceff_19d24519977",
+      "task_3dfe79de31aa1_19d24519977",
+      "task_414ff1d20ef92_19d24519977",
+      "task_1a4f70cdfd8d1_19d24519977",
+      "task_3280ded300e49_19d24519977",
+      "task_2e8d080c8564f_19d24519978",
+      "task_b56c0d52c3ab_19d24519978",
+      "task_84a60e3e8e8d7_19d24519978",
+      "task_95a76348daf1c_19d24519978",
+      "task_93608304c3cda_19d24519978"
+    ],
+    "completionStatus": {
+      "task_89a98df3b7fc1_19d24519977": true,
+      "task_557a9d611178e_19d24519977": false,
+      "task_8ad8d4ac17548_19d24519977": false,
+      "task_47506531e4861_19d24519977": false,
+      "task_95b6a0b07ceff_19d24519977": false,
+      "task_3dfe79de31aa1_19d24519977": false,
+      "task_414ff1d20ef92_19d24519977": false,
+      "task_1a4f70cdfd8d1_19d24519977": false,
+      "task_3280ded300e49_19d24519977": false,
+      "task_2e8d080c8564f_19d24519978": false,
+      "task_b56c0d52c3ab_19d24519978": false,
+      "task_84a60e3e8e8d7_19d24519978": false,
+      "task_95a76348daf1c_19d24519978": true,
+      "task_93608304c3cda_19d24519978": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "data_scientist",
+      "subjectStream": "ComputerScience",
+      "adaptive": {
+        "targetDifficulty": 2
+      },
+      "sequence": {
+        "count": 14
+      }
+    }
+  },
+  {
+    "id": "plan_6d471cbeac57b_19d245226dc",
+    "userId": "acct_ccfbbca37d769_19d2451e7c8",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-04-07"
+    },
+    "tasks": [
+      "task_cb6fef1b7dba9_19d2452260b",
+      "task_976953cb22091_19d2452260b",
+      "task_22435cfc8b9c1_19d2452260b",
+      "task_adc71e31da973_19d2452260b",
+      "task_b2046a7b00deb_19d2452260b",
+      "task_e527f3f5c910e_19d2452260b",
+      "task_26f122e3a5218_19d2452260b",
+      "task_5d41713d2f839_19d2452260b",
+      "task_db0755416e76a_19d2452260b",
+      "task_1c69ed345f14b_19d2452260b",
+      "task_d8e0a63f1cfbf_19d2452260b",
+      "task_f5bb546264fa3_19d2452260b",
+      "task_c1f17dd955322_19d2452260b",
+      "task_f3e0538f54c04_19d2452260b"
+    ],
+    "completionStatus": {
+      "task_cb6fef1b7dba9_19d2452260b": true,
+      "task_976953cb22091_19d2452260b": false,
+      "task_22435cfc8b9c1_19d2452260b": false,
+      "task_adc71e31da973_19d2452260b": false,
+      "task_b2046a7b00deb_19d2452260b": false,
+      "task_e527f3f5c910e_19d2452260b": false,
+      "task_26f122e3a5218_19d2452260b": false,
+      "task_5d41713d2f839_19d2452260b": false,
+      "task_db0755416e76a_19d2452260b": false,
+      "task_1c69ed345f14b_19d2452260b": false,
+      "task_d8e0a63f1cfbf_19d2452260b": false,
+      "task_f5bb546264fa3_19d2452260b": false,
+      "task_c1f17dd955322_19d2452260b": false,
+      "task_f3e0538f54c04_19d2452260b": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "environmental_scientist",
+      "subjectStream": "Science",
+      "adaptive": {
+        "targetDifficulty": 2
+      },
+      "sequence": {
+        "count": 14
+      }
+    }
+  },
+  {
+    "id": "plan_e3124fe563992_19d2452fb76",
+    "userId": "acct_751df49cef337_19d2452bb5b",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-04-07"
+    },
+    "tasks": [
+      "task_a3f2b499303fa_19d2452fab6",
+      "task_b30a47f45ab9c_19d2452fab6",
+      "task_d1d8ff8240097_19d2452fab6",
+      "task_44d1c44c069ac_19d2452fab6",
+      "task_e93856f8624f4_19d2452fab6",
+      "task_c4577ad37d7d5_19d2452fab6",
+      "task_e16aa7980b3a6_19d2452fab6",
+      "task_dd2f43f025183_19d2452fab6",
+      "task_1aab1c4dddcc6_19d2452fab6",
+      "task_00afab8e572fe_19d2452fab6",
+      "task_1e3dce0872e99_19d2452fab6",
+      "task_16ea4210f051b_19d2452fab6",
+      "task_c5d4419a0793d_19d2452fab6",
+      "task_d477ca0e93405_19d2452fab6"
+    ],
+    "completionStatus": {
+      "task_a3f2b499303fa_19d2452fab6": true,
+      "task_b30a47f45ab9c_19d2452fab6": false,
+      "task_d1d8ff8240097_19d2452fab6": false,
+      "task_44d1c44c069ac_19d2452fab6": false,
+      "task_e93856f8624f4_19d2452fab6": false,
+      "task_c4577ad37d7d5_19d2452fab6": false,
+      "task_e16aa7980b3a6_19d2452fab6": false,
+      "task_dd2f43f025183_19d2452fab6": false,
+      "task_1aab1c4dddcc6_19d2452fab6": false,
+      "task_00afab8e572fe_19d2452fab6": false,
+      "task_1e3dce0872e99_19d2452fab6": false,
+      "task_16ea4210f051b_19d2452fab6": false,
+      "task_c5d4419a0793d_19d2452fab6": false,
+      "task_d477ca0e93405_19d2452fab6": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "marine_biologist",
+      "subjectStream": "Science",
+      "adaptive": {
+        "targetDifficulty": 2
+      },
+      "sequence": {
+        "count": 14
+      }
+    }
+  },
+  {
+    "id": "plan_03a081708c337_19d2575d5fd",
+    "userId": "acct_b2313eb66a08a_19d2575d153",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-04-07"
+    },
+    "tasks": [
+      "task_c06669d514e61_19d2575d342",
+      "task_4949bd9f62946_19d2575d343",
+      "task_55eaadb98a7ae_19d2575d343",
+      "task_157fe413b9f4e_19d2575d343",
+      "task_cbb36b164c05e_19d2575d343",
+      "task_2b24e1ebd0037_19d2575d343",
+      "task_91e40ae2e7e0b_19d2575d343",
+      "task_62a795b0ce47f_19d2575d344",
+      "task_625a7d2233379_19d2575d344",
+      "task_212e6243a7156_19d2575d344",
+      "task_c9881715f8538_19d2575d344",
+      "task_5d5c6d6bf4d8b_19d2575d344",
+      "task_e6c078e42891c_19d2575d344",
+      "task_5d26bdcd75eb6_19d2575d344"
+    ],
+    "completionStatus": {
+      "task_c06669d514e61_19d2575d342": true,
+      "task_4949bd9f62946_19d2575d343": false,
+      "task_55eaadb98a7ae_19d2575d343": false,
+      "task_157fe413b9f4e_19d2575d343": false,
+      "task_cbb36b164c05e_19d2575d343": false,
+      "task_2b24e1ebd0037_19d2575d343": false,
+      "task_91e40ae2e7e0b_19d2575d343": false,
+      "task_62a795b0ce47f_19d2575d344": false,
+      "task_625a7d2233379_19d2575d344": false,
+      "task_212e6243a7156_19d2575d344": false,
+      "task_c9881715f8538_19d2575d344": false,
+      "task_5d5c6d6bf4d8b_19d2575d344": false,
+      "task_e6c078e42891c_19d2575d344": true,
+      "task_5d26bdcd75eb6_19d2575d344": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "data_scientist",
+      "subjectStream": "ComputerScience",
+      "adaptive": {
+        "targetDifficulty": 2
+      },
+      "sequence": {
+        "count": 14
+      }
+    }
+  },
+  {
+    "id": "plan_658de2b1c84b1_19d257b524d",
+    "userId": "acct_05c8e0c305e5c_19d257b0c4e",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-04-07"
+    },
+    "tasks": [
+      "task_5a945d6082939_19d257b5044",
+      "task_7f7ba255a1585_19d257b5044",
+      "task_be0c0b37c7cdd_19d257b5044",
+      "task_285dbfd254ec4_19d257b5044",
+      "task_00f0292d43add_19d257b5044",
+      "task_b4f98d38a81f2_19d257b5044",
+      "task_4172d9eaf64fa_19d257b5044",
+      "task_b99d5c982ce53_19d257b5044",
+      "task_68524d217b681_19d257b5044",
+      "task_7491274abcbc1_19d257b5045",
+      "task_8bce2f2e1a967_19d257b5045",
+      "task_5f075d40b0555_19d257b5045",
+      "task_7ad8555c229a8_19d257b5045",
+      "task_47b18cc4dd2c5_19d257b5045"
+    ],
+    "completionStatus": {
+      "task_5a945d6082939_19d257b5044": true,
+      "task_7f7ba255a1585_19d257b5044": false,
+      "task_be0c0b37c7cdd_19d257b5044": false,
+      "task_285dbfd254ec4_19d257b5044": false,
+      "task_00f0292d43add_19d257b5044": false,
+      "task_b4f98d38a81f2_19d257b5044": false,
+      "task_4172d9eaf64fa_19d257b5044": false,
+      "task_b99d5c982ce53_19d257b5044": false,
+      "task_68524d217b681_19d257b5044": false,
+      "task_7491274abcbc1_19d257b5045": false,
+      "task_8bce2f2e1a967_19d257b5045": false,
+      "task_5f075d40b0555_19d257b5045": false,
+      "task_7ad8555c229a8_19d257b5045": false,
+      "task_47b18cc4dd2c5_19d257b5045": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "forensic_scientist",
+      "subjectStream": "Science",
+      "adaptive": {
+        "targetDifficulty": 2
+      },
+      "sequence": {
+        "count": 14
+      }
+    }
+  },
+  {
+    "id": "plan_2f49bc63e9528_19d258bfd2f",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-25",
+      "end": "2026-04-07"
+    },
+    "tasks": [
+      "task_d9e346e68e858_19d258bfbb1",
+      "task_f251be24c3622_19d258bfbb1",
+      "task_4580a0dc649bf_19d258bfbb1",
+      "task_60f7adae4dd15_19d258bfbb1",
+      "task_8e46fb5663c9_19d258bfbb1",
+      "task_ebc4520aeae71_19d258bfbb1",
+      "task_f7156f252fe9_19d258bfbb1",
+      "task_851dc73399e89_19d258bfbb2",
+      "task_8a5de5f0aae98_19d258bfbb2",
+      "task_8343491806d8b_19d258bfbb2",
+      "task_13430834bb40e_19d258bfbb2",
+      "task_9f576e1eaece6_19d258bfbb2",
+      "task_36b64b7544d6e_19d258bfbb2",
+      "task_280b5103d4412_19d258bfbb2"
+    ],
+    "completionStatus": {
+      "task_d9e346e68e858_19d258bfbb1": true,
+      "task_f251be24c3622_19d258bfbb1": false,
+      "task_4580a0dc649bf_19d258bfbb1": false,
+      "task_60f7adae4dd15_19d258bfbb1": false,
+      "task_8e46fb5663c9_19d258bfbb1": false,
+      "task_ebc4520aeae71_19d258bfbb1": false,
+      "task_f7156f252fe9_19d258bfbb1": false,
+      "task_851dc73399e89_19d258bfbb2": false,
+      "task_8a5de5f0aae98_19d258bfbb2": false,
+      "task_8343491806d8b_19d258bfbb2": false,
+      "task_13430834bb40e_19d258bfbb2": false,
+      "task_9f576e1eaece6_19d258bfbb2": false,
+      "task_36b64b7544d6e_19d258bfbb2": false,
+      "task_280b5103d4412_19d258bfbb2": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "architect",
+      "subjectStream": "Commerce",
+      "adaptive": {
+        "targetDifficulty": 2
+      },
+      "sequence": {
+        "count": 14
+      }
+    }
+  },
+  {
+    "id": "plan_c38266ae0d6f4_19d28b15103",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-26",
+      "end": "2026-04-08"
+    },
+    "tasks": [
+      "task_707675563812a_19d28b14f1a",
+      "task_8721468612f1c_19d28b14f1b",
+      "task_21f207ad4a9fe_19d28b14f1b",
+      "task_26a6b700eb4a9_19d28b14f1b",
+      "task_64e84cc779ff9_19d28b14f1b",
+      "task_8bd7b79332dad_19d28b14f1b",
+      "task_9c48d2e6eebc1_19d28b14f1b",
+      "task_6ade20fa829cc_19d28b14f1b",
+      "task_d8260e5d610e2_19d28b14f1b",
+      "task_a078842501e79_19d28b14f1c",
+      "task_8d358dead6772_19d28b14f1c",
+      "task_3ad1f42f39d6c_19d28b14f1c",
+      "task_b885421ec2c04_19d28b14f1c",
+      "task_2c01d95caa5cd_19d28b14f1c"
+    ],
+    "completionStatus": {
+      "task_707675563812a_19d28b14f1a": true,
+      "task_8721468612f1c_19d28b14f1b": true,
+      "task_21f207ad4a9fe_19d28b14f1b": false,
+      "task_26a6b700eb4a9_19d28b14f1b": false,
+      "task_64e84cc779ff9_19d28b14f1b": false,
+      "task_8bd7b79332dad_19d28b14f1b": false,
+      "task_9c48d2e6eebc1_19d28b14f1b": false,
+      "task_6ade20fa829cc_19d28b14f1b": false,
+      "task_d8260e5d610e2_19d28b14f1b": false,
+      "task_a078842501e79_19d28b14f1c": false,
+      "task_8d358dead6772_19d28b14f1c": false,
+      "task_3ad1f42f39d6c_19d28b14f1c": false,
+      "task_b885421ec2c04_19d28b14f1c": false,
+      "task_2c01d95caa5cd_19d28b14f1c": false,
+      "task_f251be24c3622_19d258bfbb1": true
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "environmental_scientist",
+      "subjectStream": "ComputerScience",
+      "adaptive": {
+        "targetDifficulty": 4
+      },
+      "sequence": {
+        "count": 14
+      }
+    }
+  },
+  {
+    "id": "plan_93e9bbca45dff_19d296a34c8",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-26",
+      "end": "2026-04-15"
+    },
+    "tasks": [
+      "task_92b0597266f05_19d296a34c2",
+      "task_4ab3ce97d4594_19d296ac0e4",
+      "task_2b009be4b504_19d296afb5e",
+      "task_5d38f079172bb_19d296aff54",
+      "task_0d803cf770d8c_19d296b0239",
+      "task_059faeaa4e94f_19d296b036f",
+      "task_b4641178f70e5_19d296b061e",
+      "task_c511a8e9d49fd_19d296b0780",
+      "task_4624ba6ea276e_19d296b0931",
+      "task_66fd33cb90c18_19d296d935e",
+      "task_2583900ab413b_19d296d947d",
+      "task_166f04aa230db_19d296d9bf1",
+      "task_3a4cf61340f68_19d296da070",
+      "task_10d26e79e315b_19d296da417",
+      "task_a820f9057ce84_19d296da978",
+      "task_3cb0e10884544_19d296dacb9",
+      "task_ff3f42d75e213_19d296db045",
+      "task_5efc593ae7363_19d296db3e0",
+      "task_0b954d54ac0c9_19d296db793",
+      "task_4315fc2cf985e_19d296db940"
+    ],
+    "completionStatus": {
+      "task_92b0597266f05_19d296a34c2": true,
+      "task_4ab3ce97d4594_19d296ac0e4": true,
+      "task_2b009be4b504_19d296afb5e": true,
+      "task_21f207ad4a9fe_19d28b14f1b": true,
+      "task_5d38f079172bb_19d296aff54": true,
+      "task_0d803cf770d8c_19d296b0239": true,
+      "task_059faeaa4e94f_19d296b036f": true,
+      "task_b4641178f70e5_19d296b061e": true,
+      "task_c511a8e9d49fd_19d296b0780": true,
+      "task_4624ba6ea276e_19d296b0931": true,
+      "task_66fd33cb90c18_19d296d935e": true,
+      "task_2583900ab413b_19d296d947d": true,
+      "task_166f04aa230db_19d296d9bf1": true,
+      "task_3a4cf61340f68_19d296da070": true,
+      "task_10d26e79e315b_19d296da417": true,
+      "task_a820f9057ce84_19d296da978": true,
+      "task_3cb0e10884544_19d296dacb9": true,
+      "task_ff3f42d75e213_19d296db045": true,
+      "task_5efc593ae7363_19d296db3e0": true,
+      "task_0b954d54ac0c9_19d296db793": true,
+      "task_4315fc2cf985e_19d296db940": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "psychometrician",
+      "subjectStream": "Science",
+      "adaptive": {
+        "targetDifficulty": 4
+      },
+      "generator": {
+        "grade": 12,
+        "availableTimePerDay": 30,
+        "testRunId": null
+      },
+      "sequence": {
+        "count": 21,
+        "nextIndex": 20
+      }
+    }
+  },
+  {
+    "id": "plan_58f1ebb74d9ac_19d299d9540",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-26",
+      "end": "2026-04-15"
+    },
+    "tasks": [
+      "task_4b16aa5827011_19d299d9534"
+    ],
+    "completionStatus": {
+      "task_4b16aa5827011_19d299d9534": false,
+      "task_0b954d54ac0c9_19d296db793": false,
+      "task_5efc593ae7363_19d296db3e0": false,
+      "task_ff3f42d75e213_19d296db045": false,
+      "task_3cb0e10884544_19d296dacb9": false,
+      "task_a820f9057ce84_19d296da978": false,
+      "task_10d26e79e315b_19d296da417": false,
+      "task_3a4cf61340f68_19d296da070": false,
+      "task_166f04aa230db_19d296d9bf1": false,
+      "task_2583900ab413b_19d296d947d": false,
+      "task_66fd33cb90c18_19d296d935e": false,
+      "task_4624ba6ea276e_19d296b0931": false,
+      "task_c511a8e9d49fd_19d296b0780": false,
+      "task_b4641178f70e5_19d296b061e": false,
+      "task_059faeaa4e94f_19d296b036f": false,
+      "task_0d803cf770d8c_19d296b0239": false,
+      "task_5d38f079172bb_19d296aff54": false,
+      "task_21f207ad4a9fe_19d28b14f1b": false,
+      "task_2b009be4b504_19d296afb5e": false,
+      "task_f251be24c3622_19d258bfbb1": false,
+      "task_8721468612f1c_19d28b14f1b": false,
+      "task_4ab3ce97d4594_19d296ac0e4": false,
+      "task_16ec3a4741949_19d243d4819": false,
+      "task_d9e346e68e858_19d258bfbb1": false,
+      "task_707675563812a_19d28b14f1a": false,
+      "task_92b0597266f05_19d296a34c2": false,
+      "task_5bff10c51be05_19d23dba569": false,
+      "task_932c624b996b7_19d23ddec23": false,
+      "task_9a7e64d613b0b_19d24358bcf": false,
+      "task_f27bbd28bf5ab_19d23dba569": false,
+      "task_2929a9b24865b_19d23ddec24": false,
+      "task_3fd1bd7dc553_19d24358bcf": false,
+      "task_42e39487357dc_19d243d4819": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "mechanical_engineer",
+      "subjectStream": "Science",
+      "adaptive": {
+        "targetDifficulty": 4
+      },
+      "generator": {
+        "grade": 11,
+        "availableTimePerDay": 90,
+        "testRunId": null
+      },
+      "sequence": {
+        "count": 21,
+        "nextIndex": 1,
+        "lastTaskCompletedDate": "2026-03-26"
+      }
+    }
+  },
+  {
+    "id": "plan_ced53d6530427_19d29a4497b",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-26",
+      "end": "2026-04-15"
+    },
+    "tasks": [
+      "task_7b73184979cc6_19d29a44973"
+    ],
+    "completionStatus": {
+      "task_7b73184979cc6_19d29a44973": true,
+      "task_5bff10c51be05_19d23dba569": true,
+      "task_932c624b996b7_19d23ddec23": true,
+      "task_9a7e64d613b0b_19d24358bcf": true,
+      "task_16ec3a4741949_19d243d4819": true,
+      "task_d9e346e68e858_19d258bfbb1": true,
+      "task_707675563812a_19d28b14f1a": true,
+      "task_92b0597266f05_19d296a34c2": true,
+      "task_4b16aa5827011_19d299d9534": true,
+      "task_f27bbd28bf5ab_19d23dba569": true,
+      "task_2929a9b24865b_19d23ddec24": true,
+      "task_3fd1bd7dc553_19d24358bcf": false,
+      "task_42e39487357dc_19d243d4819": true,
+      "task_f251be24c3622_19d258bfbb1": true,
+      "task_8721468612f1c_19d28b14f1b": true,
+      "task_4ab3ce97d4594_19d296ac0e4": true
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "environmental_scientist",
+      "subjectStream": "Design",
+      "adaptive": {
+        "targetDifficulty": 2
+      },
+      "generator": {
+        "grade": 11,
+        "availableTimePerDay": 90,
+        "testRunId": null
+      },
+      "sequence": {
+        "count": 21,
+        "nextIndex": 1,
+        "lastTaskCompletedDate": "2026-03-26"
+      }
+    }
+  },
+  {
+    "id": "plan_e851c174fe0d3_19d29c7189b",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-26",
+      "end": "2026-04-15"
+    },
+    "tasks": [
+      "task_7714a69aa384b_19d29c71895"
+    ],
+    "completionStatus": {
+      "task_7714a69aa384b_19d29c71895": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "product_manager",
+      "subjectStream": "Science",
+      "adaptive": {
+        "targetDifficulty": 4
+      },
+      "generator": {
+        "grade": 11,
+        "availableTimePerDay": 90,
+        "testRunId": null
+      },
+      "sequence": {
+        "count": 21,
+        "nextIndex": 1,
+        "lastTaskCompletedDate": null
+      }
+    }
+  },
+  {
+    "id": "plan_ed231ef95d78_19d2ac3faa2",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-26",
+      "end": "2026-04-15"
+    },
+    "tasks": [
+      "task_093d42b286a35_19d2ac3fa99"
+    ],
+    "completionStatus": {
+      "task_093d42b286a35_19d2ac3fa99": true,
+      "task_8721468612f1c_19d28b14f1b": true,
+      "task_707675563812a_19d28b14f1a": true
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "environmental_scientist",
+      "subjectStream": "Science",
+      "adaptive": {
+        "targetDifficulty": 4
+      },
+      "generator": {
+        "grade": 10,
+        "availableTimePerDay": 90,
+        "testRunId": null
+      },
+      "sequence": {
+        "count": 21,
+        "nextIndex": 1,
+        "lastTaskCompletedDate": "2026-03-26"
+      }
+    }
+  },
+  {
+    "id": "plan_33cbe2291edc3_19d2af5398c",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-26",
+      "end": "2026-04-15"
+    },
+    "tasks": [
+      "task_b6c01d612d5d_19d2af53987"
+    ],
+    "completionStatus": {
+      "task_b6c01d612d5d_19d2af53987": true
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "veterinarian",
+      "subjectStream": "Science",
+      "adaptive": {
+        "targetDifficulty": 4
+      },
+      "generator": {
+        "grade": 11,
+        "availableTimePerDay": 90,
+        "testRunId": null
+      },
+      "sequence": {
+        "count": 21,
+        "nextIndex": 1,
+        "lastTaskCompletedDate": "2026-03-26"
+      }
+    }
+  },
+  {
+    "id": "plan_3a84400464ea8_19d3393b341",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-28",
+      "end": "2026-04-17"
+    },
+    "tasks": [
+      "task_7c147b21ca0e7_19d3393b33b"
+    ],
+    "completionStatus": {
+      "task_7c147b21ca0e7_19d3393b33b": true
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "data_scientist",
+      "subjectStream": "ComputerScience",
+      "adaptive": {
+        "targetDifficulty": 4
+      },
+      "generator": {
+        "grade": 12,
+        "availableTimePerDay": 90,
+        "testRunId": null
+      },
+      "sequence": {
+        "count": 21,
+        "nextIndex": 1,
+        "lastTaskCompletedDate": "2026-03-28"
+      }
+    }
+  },
+  {
+    "id": "plan_8b02a1540c66f_19d34509638",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-28",
+      "end": "2026-04-17"
+    },
+    "tasks": [
+      "task_3864456bef32e_19d34509630"
+    ],
+    "completionStatus": {
+      "task_3864456bef32e_19d34509630": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "architect",
+      "subjectStream": "Science",
+      "adaptive": {
+        "targetDifficulty": 4
+      },
+      "generator": {
+        "grade": 10,
+        "availableTimePerDay": 90,
+        "testRunId": null
+      },
+      "sequence": {
+        "count": 21,
+        "nextIndex": 1,
+        "lastTaskCompletedDate": "2026-03-28"
+      }
+    }
+  },
+  {
+    "id": "plan_756429eae7dfd_19d345b7114",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-28",
+      "end": "2026-04-17"
+    },
+    "tasks": [
+      "task_3aa42e162a7f4_19d345b710d"
+    ],
+    "completionStatus": {
+      "task_3aa42e162a7f4_19d345b710d": false
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "environmental_chemist",
+      "subjectStream": "Science",
+      "adaptive": {
+        "targetDifficulty": 4
+      },
+      "generator": {
+        "grade": 10,
+        "availableTimePerDay": 90,
+        "testRunId": null
+      },
+      "sequence": {
+        "count": 21,
+        "nextIndex": 1,
+        "lastTaskCompletedDate": "2026-03-28"
+      }
+    }
+  },
+  {
+    "id": "plan_665ada6aa2724_19d3e0897a0",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-30",
+      "end": "2026-04-19"
+    },
+    "tasks": [
+      "task_250137d723599_19d3e089787"
+    ],
+    "completionStatus": {
+      "task_250137d723599_19d3e089787": false,
+      "task_9a7e64d613b0b_19d24358bcf": true
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "system_analyst",
+      "subjectStream": "Design",
+      "adaptive": {
+        "targetDifficulty": 4
+      },
+      "generator": {
+        "grade": 10,
+        "availableTimePerDay": 90,
+        "testRunId": null
+      },
+      "sequence": {
+        "count": 21,
+        "nextIndex": 1,
+        "lastTaskCompletedDate": "2026-03-30"
+      }
+    }
+  },
+  {
+    "id": "plan_152982cfa606b_19d3e16db36",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-30",
+      "end": "2026-04-19"
+    },
+    "tasks": [
+      "task_598f782940881_19d3e16db29"
+    ],
+    "completionStatus": {
+      "task_598f782940881_19d3e16db29": true
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "data_scientist",
+      "subjectStream": "ComputerScience",
+      "adaptive": {
+        "targetDifficulty": 4
+      },
+      "generator": {
+        "grade": 10,
+        "availableTimePerDay": 90,
+        "testRunId": null
+      },
+      "sequence": {
+        "count": 21,
+        "nextIndex": 1,
+        "lastTaskCompletedDate": "2026-03-30"
+      }
+    }
+  },
+  {
+    "id": "plan_c8a195e03e748_19d3e314155",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "dateRange": {
+      "start": "2026-03-30",
+      "end": "2026-04-19"
+    },
+    "tasks": [
+      "task_b167b45b2efe8_19d3e31413d"
+    ],
+    "completionStatus": {
+      "task_b167b45b2efe8_19d3e31413d": true
+    },
+    "meta": {
+      "generatedFrom": "career",
+      "careerId": "data_scientist",
+      "subjectStream": "Science",
+      "adaptive": {
+        "targetDifficulty": 4
+      },
+      "generator": {
+        "grade": 12,
+        "availableTimePerDay": 90,
+        "testRunId": null
+      },
+      "sequence": {
+        "count": 21,
+        "nextIndex": 1,
+        "lastTaskCompletedDate": "2026-03-30"
+      }
+    }
   }
 ]

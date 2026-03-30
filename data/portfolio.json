@@ -1,0 +1,122 @@
+[
+  {
+    "id": "portfolio_acct_f50f0ba808f87_19d23a64420_task_a28a008f6a6e3_19d23a64475",
+    "userId": "acct_f50f0ba808f87_19d23a64420",
+    "taskId": "task_a28a008f6a6e3_19d23a64475",
+    "taskTitle": "Portfolio Project: Systems Analyst (Showcase)",
+    "careerId": "system_analyst",
+    "subjectStream": "Commerce",
+    "portfolioArtifact": true,
+    "createdAt": "2026-03-25T06:19:52.357Z",
+    "updatedAt": "2026-03-25T06:19:52.357Z",
+    "meta": {
+      "scope": "monthly",
+      "source": "career"
+    }
+  },
+  {
+    "id": "portfolio_acct_ab37ec26b341b_19d23d6b28f_task_2012d8f5caf79_19d23d6bc82",
+    "userId": "acct_ab37ec26b341b_19d23d6b28f",
+    "taskId": "task_2012d8f5caf79_19d23d6bc82",
+    "taskTitle": "Portfolio Project: Systems Analyst (Showcase)",
+    "careerId": "system_analyst",
+    "subjectStream": "Commerce",
+    "portfolioArtifact": true,
+    "createdAt": "2026-03-25T07:12:49.947Z",
+    "updatedAt": "2026-03-25T07:12:49.947Z",
+    "meta": {
+      "scope": "monthly",
+      "source": "career"
+    }
+  },
+  {
+    "id": "portfolio_acct_68a94c8100174_19d23432d2b_task_23675715c75c_19d23dba569",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "taskId": "task_23675715c75c_19d23dba569",
+    "taskTitle": "Portfolio Project: Data Scientist (Showcase)",
+    "careerId": "data_scientist",
+    "subjectStream": "ComputerScience",
+    "portfolioArtifact": true,
+    "createdAt": "2026-03-25T07:18:21.643Z",
+    "updatedAt": "2026-03-25T07:18:21.643Z",
+    "meta": {
+      "scope": "monthly",
+      "source": "career"
+    }
+  },
+  {
+    "id": "portfolio_acct_5c9f5817963f7_19d2425b4b2_task_9ee2fb7b77757_19d2425b516",
+    "userId": "acct_5c9f5817963f7_19d2425b4b2",
+    "taskId": "task_9ee2fb7b77757_19d2425b516",
+    "taskTitle": "Advanced Mission 13: Data Scientist",
+    "careerId": "data_scientist",
+    "subjectStream": "ComputerScience",
+    "portfolioArtifact": true,
+    "createdAt": "2026-03-25T08:39:04.458Z",
+    "updatedAt": "2026-03-25T08:39:04.458Z",
+    "meta": {
+      "scope": "daily",
+      "source": "career"
+    }
+  },
+  {
+    "id": "portfolio_acct_68a94c8100174_19d23432d2b_task_42e20a92a5a49_19d24358bd0",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "taskId": "task_42e20a92a5a49_19d24358bd0",
+    "taskTitle": "Advanced Mission 13: Systems Analyst",
+    "careerId": "system_analyst",
+    "subjectStream": "Commerce",
+    "portfolioArtifact": true,
+    "createdAt": "2026-03-25T08:56:44.066Z",
+    "updatedAt": "2026-03-25T08:56:44.066Z",
+    "meta": {
+      "scope": "daily",
+      "source": "career"
+    }
+  },
+  {
+    "id": "portfolio_acct_68a94c8100174_19d23432d2b_task_79676d14ed525_19d24358bd0",
+    "userId": "acct_68a94c8100174_19d23432d2b",
+    "taskId": "task_79676d14ed525_19d24358bd0",
+    "taskTitle": "Advanced Mission 14: Systems Analyst",
+    "careerId": "system_analyst",
+    "subjectStream": "Commerce",
+    "portfolioArtifact": true,
+    "createdAt": "2026-03-25T08:56:44.585Z",
+    "updatedAt": "2026-03-25T08:56:44.585Z",
+    "meta": {
+      "scope": "daily",
+      "source": "career"
+    }
+  },
+  {
+    "id": "portfolio_acct_6cb604061a445_19d24519911_task_95a76348daf1c_19d24519978",
+    "userId": "acct_6cb604061a445_19d24519911",
+    "taskId": "task_95a76348daf1c_19d24519978",
+    "taskTitle": "Advanced Mission 13: Data Scientist",
+    "careerId": "data_scientist",
+    "subjectStream": "ComputerScience",
+    "portfolioArtifact": true,
+    "createdAt": "2026-03-25T09:27:01.041Z",
+    "updatedAt": "2026-03-25T09:27:01.041Z",
+    "meta": {
+      "scope": "daily",
+      "source": "career"
+    }
+  },
+  {
+    "id": "portfolio_acct_b2313eb66a08a_19d2575d153_task_e6c078e42891c_19d2575d344",
+    "userId": "acct_b2313eb66a08a_19d2575d153",
+    "taskId": "task_e6c078e42891c_19d2575d344",
+    "taskTitle": "Advanced Mission 13: Data Scientist",
+    "careerId": "data_scientist",
+    "subjectStream": "ComputerScience",
+    "portfolioArtifact": true,
+    "createdAt": "2026-03-25T14:46:13.025Z",
+    "updatedAt": "2026-03-25T14:46:13.025Z",
+    "meta": {
+      "scope": "daily",
+      "source": "career"
+    }
+  }
+]

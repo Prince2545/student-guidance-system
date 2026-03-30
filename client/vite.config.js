@@ -7,6 +7,11 @@ export default defineConfig({
   test: {
     environment: "jsdom",
     setupFiles: "./src/test/setup.js",
-    globals: true
+    globals: true,
+    // Windows + workspace paths with spaces can cause Vitest workers to hang.
+    // Force single-thread execution to keep the runner reliable.
+    pool: "threads",
+    singleThread: true,
+    fileParallelism: false,
   }
 })

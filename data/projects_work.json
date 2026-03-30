@@ -1,0 +1,200 @@
+[
+  {
+    "id": "proj_ea7fdc75d604d_19d1c39dfd5",
+    "ownerId": "acct_d1346be9039_19d1c397678",
+    "title": "Workspace 1",
+    "description": "hybrid",
+    "status": "active",
+    "createdAt": "2026-03-23T19:44:08.146Z",
+    "updatedAt": "2026-03-23T19:44:08.146Z"
+  },
+  {
+    "id": "proj_cc235085a4bc7_19d23432dd2",
+    "ownerId": "acct_68a94c8100174_19d23432d2b",
+    "title": "My Workspace",
+    "description": "Default project",
+    "status": "active",
+    "createdAt": "2026-03-25T04:31:38.450Z",
+    "updatedAt": "2026-03-25T04:31:38.450Z"
+  },
+  {
+    "id": "proj_ee73d8acb06c8_19d2391abe6",
+    "ownerId": "acct_eaf07e99be13b_19d2391ab7b",
+    "title": "Career Discovery Workspace",
+    "description": "Generated for career exploration tasks",
+    "status": "active",
+    "createdAt": "2026-03-25T05:57:22.534Z",
+    "updatedAt": "2026-03-25T05:57:22.534Z"
+  },
+  {
+    "id": "proj_f29579ec7408c_19d239850d4",
+    "ownerId": "acct_0b9d2402edc58_19d23985060",
+    "title": "UpProj",
+    "description": "x",
+    "status": "active",
+    "createdAt": "2026-03-25T06:04:37.972Z",
+    "updatedAt": "2026-03-25T06:04:37.972Z"
+  },
+  {
+    "id": "proj_c52520de4462c_19d239882bd",
+    "ownerId": "acct_58923d4334382_19d23988263",
+    "title": "UpProj",
+    "description": "x",
+    "status": "active",
+    "createdAt": "2026-03-25T06:04:50.749Z",
+    "updatedAt": "2026-03-25T06:04:50.749Z"
+  },
+  {
+    "id": "proj_fc0769272ca26_19d23a64473",
+    "ownerId": "acct_f50f0ba808f87_19d23a64420",
+    "title": "Career Discovery Workspace",
+    "description": "Generated for career exploration tasks",
+    "status": "active",
+    "createdAt": "2026-03-25T06:19:52.307Z",
+    "updatedAt": "2026-03-25T06:19:52.307Z"
+  },
+  {
+    "id": "proj_8610dc589bd12_19d23d06aae",
+    "ownerId": "acct_355d5324a0e7b_19d23d068a6",
+    "title": "My Workspace",
+    "description": "Default project",
+    "status": "active",
+    "createdAt": "2026-03-25T07:05:54.606Z",
+    "updatedAt": "2026-03-25T07:05:54.606Z"
+  },
+  {
+    "id": "proj_d2151921c599b_19d23d59e5d",
+    "ownerId": "acct_c4e728ef55fc2_19d23d59de2",
+    "title": "My Workspace",
+    "description": "Default project",
+    "status": "active",
+    "createdAt": "2026-03-25T07:11:35.517Z",
+    "updatedAt": "2026-03-25T07:11:35.517Z"
+  },
+  {
+    "id": "proj_e630e24244e38_19d23d6bc7a",
+    "ownerId": "acct_ab37ec26b341b_19d23d6b28f",
+    "title": "Career Discovery Workspace",
+    "description": "Generated for career exploration tasks",
+    "status": "active",
+    "createdAt": "2026-03-25T07:12:48.762Z",
+    "updatedAt": "2026-03-25T07:12:48.762Z"
+  },
+  {
+    "id": "proj_24222e5902ab6_19d2425b512",
+    "ownerId": "acct_5c9f5817963f7_19d2425b4b2",
+    "title": "Career Discovery Workspace",
+    "description": "Generated for career exploration tasks",
+    "status": "active",
+    "createdAt": "2026-03-25T08:39:04.210Z",
+    "updatedAt": "2026-03-25T08:39:04.210Z"
+  },
+  {
+    "id": "proj_df68cb0559dce_19d242a1430",
+    "ownerId": "acct_7537089a94355_19d242a1313",
+    "title": "My Workspace",
+    "description": "Default project",
+    "status": "active",
+    "createdAt": "2026-03-25T08:43:50.704Z",
+    "updatedAt": "2026-03-25T08:43:50.704Z"
+  },
+  {
+    "id": "proj_6c810016cff4e_19d242cae01",
+    "ownerId": "acct_2f9a10b03faff_19d242cad2d",
+    "title": "My Workspace",
+    "description": "Default project",
+    "status": "active",
+    "createdAt": "2026-03-25T08:46:41.153Z",
+    "updatedAt": "2026-03-25T08:46:41.153Z"
+  },
+  {
+    "id": "proj_34e75d1f1b7c8_19d242e8835",
+    "ownerId": "acct_c74b95c0a467a_19d242e877b",
+    "title": "My Workspace",
+    "description": "Default project",
+    "status": "active",
+    "createdAt": "2026-03-25T08:48:42.549Z",
+    "updatedAt": "2026-03-25T08:48:42.549Z"
+  },
+  {
+    "id": "proj_6c5bde3988ef2_19d24519974",
+    "ownerId": "acct_6cb604061a445_19d24519911",
+    "title": "Career Discovery Workspace",
+    "description": "Generated for career exploration tasks",
+    "status": "active",
+    "createdAt": "2026-03-25T09:27:00.724Z",
+    "updatedAt": "2026-03-25T09:27:00.724Z"
+  },
+  {
+    "id": "proj_ff4690032a9ab_19d2451e83e",
+    "ownerId": "acct_ccfbbca37d769_19d2451e7c8",
+    "title": "My Workspace",
+    "description": "Default project",
+    "status": "active",
+    "createdAt": "2026-03-25T09:27:20.894Z",
+    "updatedAt": "2026-03-25T09:27:20.894Z"
+  },
+  {
+    "id": "proj_05bf57f4b7daa_19d2452bbb2",
+    "ownerId": "acct_751df49cef337_19d2452bb5b",
+    "title": "My Workspace",
+    "description": "Default project",
+    "status": "active",
+    "createdAt": "2026-03-25T09:28:15.026Z",
+    "updatedAt": "2026-03-25T09:28:15.026Z"
+  },
+  {
+    "id": "proj_469edd31babc6_19d2575d338",
+    "ownerId": "acct_b2313eb66a08a_19d2575d153",
+    "title": "Career Discovery Workspace",
+    "description": "Generated for career exploration tasks",
+    "status": "active",
+    "createdAt": "2026-03-25T14:46:12.024Z",
+    "updatedAt": "2026-03-25T14:46:12.024Z"
+  },
+  {
+    "id": "proj_7201ddf1c72e9_19d2579c146",
+    "ownerId": "acct_f193797ba69cb_19d2579c046",
+    "title": "My Workspace",
+    "description": "Default project",
+    "status": "active",
+    "createdAt": "2026-03-25T14:50:29.574Z",
+    "updatedAt": "2026-03-25T14:50:29.574Z"
+  },
+  {
+    "id": "proj_ee84702c97031_19d257a5779",
+    "ownerId": "acct_8ace5012b96a9_19d257a56dd",
+    "title": "My Workspace",
+    "description": "Default project",
+    "status": "active",
+    "createdAt": "2026-03-25T14:51:08.025Z",
+    "updatedAt": "2026-03-25T14:51:08.025Z"
+  },
+  {
+    "id": "proj_e5ea181d4dfaa_19d257b0d10",
+    "ownerId": "acct_05c8e0c305e5c_19d257b0c4e",
+    "title": "My Workspace",
+    "description": "Default project",
+    "status": "active",
+    "createdAt": "2026-03-25T14:51:54.512Z",
+    "updatedAt": "2026-03-25T14:51:54.512Z"
+  },
+  {
+    "id": "proj_ca3dacbfbe344_19d2ab91936",
+    "ownerId": "acct_47dd1f416ebf9_19d2ab91869",
+    "title": "My Workspace",
+    "description": "Default project",
+    "status": "active",
+    "createdAt": "2026-03-26T15:17:46.934Z",
+    "updatedAt": "2026-03-26T15:17:46.934Z"
+  },
+  {
+    "id": "proj_17ed2f11d4bf9_19d2abb51c4",
+    "ownerId": "acct_19b5c276d7a09_19d2abb50f3",
+    "title": "My Workspace",
+    "description": "Default project",
+    "status": "active",
+    "createdAt": "2026-03-26T15:20:12.484Z",
+    "updatedAt": "2026-03-26T15:20:12.484Z"
+  }
+]
