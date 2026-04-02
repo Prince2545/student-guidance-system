@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "student-guidance-system",
+  "compatibility_date": "2026-04-02",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "client"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
